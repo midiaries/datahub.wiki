@@ -11,7 +11,8 @@ Once you have deployed the [frontend](https://github.com/midiaries/admin-backend
 > [!TIP]
 > You can learn more about adding users and resetting passwords for user accounts [here](LINK HERE).  
 
-## Adding a Subject
+
+# Adding a Subject
 
 After logging in, click on the Subjects tab in the lefthand sidebar to bring up the Subjects page. 
 
@@ -32,7 +33,8 @@ Click the “Save” button in the bottom right of the sub-window to create the 
 > [!TIP]
 > You can learn more about the features of the Subject Information sub-window and the available demographics fields on the [Using the Subjects tab page](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab). 
 
-## Uploading a Diary
+
+# Uploading a Diary
 
 Click on the Quick Add: Diary tab in the lefthand sidebar to bring up the Manually Add Diary page. 
 
@@ -65,7 +67,8 @@ Click the “Upload” button and wait for the file to upload to the database.
 > [!TIP]
 > You can learn more about manually uploading diaries on the [Manually uploading Diaries page](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries). 
 
-## Viewing and correcting your uploaded Diary
+
+# Viewing and correcting your uploaded Diary
 
 Click on the Diaries tab in the lefthand sidebar to bring up the Recent Diaries page. 
 
@@ -99,7 +102,8 @@ If the transcript has words that are not in the MiDRF base dictionary, this will
 > [!TIP]
 > You can learn more about the pronunciation dictionary and adding words to it on the [Using the Dictionary tab page](https://github.com/midiaries/datahub/wiki/Using-the-Dictionary-tab). 
 
-## Downloading your processed files
+
+# Downloading your processed files
 
 Click the “Download Transcript 1 as...” dropdown menu and select your desired file type.  
 
@@ -108,7 +112,8 @@ Click the “Download Transcript 1 as...” dropdown menu and select your desire
  
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_15.png)
 
-## Generating reports
+
+# Generating reports
 
 Click on the Reports tab in the lefthand sidebar to bring up the Reports page. 
 
