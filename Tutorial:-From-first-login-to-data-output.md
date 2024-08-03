@@ -19,7 +19,7 @@ At the button of the Subjects page, click on the “Add Subject” button. This 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_2.png)
 
-Clicking the text “Click to save and assign next SID” underneath the “Subject ID” text field will generate a [Subject ID (SID)](LINK HERE) based on the settings you specified in the backend `.env` configuration file; e.g. TEST-001. 
+Clicking the text “Click to save and assign next SID” underneath the “Subject ID” text field will generate a [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) based on the settings you specified in [the backend `.env` configuration file](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#backend); e.g. TEST-001. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_3.png)
 
@@ -28,7 +28,7 @@ Click the “Save” button in the bottom right of the sub-window to create the 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_4.png)
 
 > [!TIP]
-> You can learn more about the features of the Subject Information sub-window and the available demographics fields on the [Using the Subjects tab page](LINK HERE). 
+> You can learn more about the features of the Subject Information sub-window and the available demographics fields on the [Using the Subjects tab page](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab). 
 
 
 Click on the Quick Add: Diary tab in the lefthand sidebar to bring up the Manually Add Diary page. 
@@ -60,7 +60,7 @@ For the purposes of this tutorial, leave the “Transcribe?” toggle toggled on
 Click the “Upload” button and wait for the file to upload to the database. 
 
 > [!TIP]
-> You can learn more about manually uploading diaries on the [Manually uploading Diaries page](LINK HERE). 
+> You can learn more about manually uploading diaries on the [Manually uploading Diaries page](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries). 
 
 Click on the Diaries tab in the lefthand sidebar to bring up the Recent Diaries page. 
 
@@ -92,12 +92,12 @@ Click the “Check” button in the top right corner of the Transcripts pane to 
 If the transcript has words that are not in the MiDRF base dictionary, this will produce a word error. Resolve this error by clicking the underlined “Add to Dictionary” text in the error menu and adding the word to the dictionary. If you want to use the resulting transcription with FAVE-Extract, provide the word’s pronunciation using the [ARPAbet phoneme set](http://www.speech.cs.cmu.edu/cgi-bin/cmudict#phones).  
 
 > [!TIP]
-> You can learn more about the pronunciation dictionary and adding words to it on the [Using the Dictionary tab page](LINK HERE). 
+> You can learn more about the pronunciation dictionary and adding words to it on the [Using the Dictionary tab page](https://github.com/midiaries/datahub/wiki/Using-the-Dictionary-tab). 
 
 Click the “Download Transcript 1 as...” dropdown menu and select your desired file type.  
 
 > [!NOTE] 
-> As of the time that this documentation was written, FAVE-Extract requires age and gender for normalization, so the Subject needs to have their birth year and gender in the Coding pane of their Subject Profile if you wish to use the “MFA TextGrid (ZIP, tg + wav)” download options with FAVE-Extract. 
+> As of the time that this documentation was written, [FAVE-Extract](https://github.com/JoFrhwld/FAVE) requires age and gender for normalization, so the Subject needs to have their birth year and gender in the Coding pane of their Subject Profile if you wish to use the “MFA TextGrid (ZIP, tg + wav)” download options with FAVE-Extract. 
  
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_15.png)
 
