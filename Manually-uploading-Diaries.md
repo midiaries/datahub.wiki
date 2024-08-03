@@ -2,6 +2,8 @@ To manually upload a Diary through the Admin Portal, navigate to the “Quick Ad
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_1.png)
 
+## Manual Profiles
+
 The first step to manually upload an audio file on the “Quick Add: Diary” page, as shown below, is to either select a Subject that has a Manual Profile or to add a Manual Profile to an existing Subject. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_2.png) 
@@ -9,9 +11,13 @@ The first step to manually upload an audio file on the “Quick Add: Diary” pa
 > [!NOTE] 
 > Subjects with Manual Profiles are simply Subjects that have at least one manually uploaded Diary associated with their profile. Otherwise, there is no difference between Subjects with Participant-created Profiles and Subjects with Manual Profiles.  
 
+### Selecting Subjects with existing Manual Profiles
+
 To select a Subject with an existing Manual Profile, click the textbox on the left-hard side of the menu pane. To find a specific Subject, you can either type their [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) into the textbox or scroll through the dropdown menu to locate their SID. Once you have located the Subject for the file you are uploading, click on their SID in the dropdown menu. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_3.png)
+
+### Adding Manual Profiles to a Subject
 
 To add a Manual Profile to a Subject, click the “Add Profile” button. This will cause a new menu to appear where you can select the Subject you would like to add a Manual Profile to. 
 
@@ -27,6 +33,8 @@ Clicking on the “Select from Subjects” textbox allows you to search for Subj
 Once you have selected a Subject, you will be able to click on the “Select Subject” button which will add a Manual Profile to the selected Subject. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_6.png) 
+
+## Uploading files
 
 After choosing a Subject with an existing Manual Profile or adding a Manual Profile to a Subject, you will be presented with a menu pane that displays the SID you have chosen, fields to select the date the audio was recorded and the corresponding audio file, and any existing audio files that are associated with the SID. 
 
