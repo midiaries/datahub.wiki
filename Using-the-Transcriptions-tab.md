@@ -10,7 +10,7 @@ The Transcriptions tab provides a place to view and manage the transcripts that 
 
 The top navigation bar provides multiple options for filtering your transcripts: 
 
-* The “Filter” search bar allows you to filter the transcripts shown by Subject ID (SID) or date 
+* The “Filter” search bar allows you to filter the transcripts shown by [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) or date 
 
 * The “Comp Only” checkbox allows you to display only the transcripts that have been marked as “Completed” 
 
@@ -57,7 +57,7 @@ The “SID” column lists the SIDs associated with the audio recordings.
 
 ## Transcription
 
-The “Transcription” column provides the [Diary Number](LINK HERE) of the base Diary entry and the specific transcript number that has been checked. 
+The “Transcription” column provides the [Diary Number](https://github.com/midiaries/datahub/wiki/Glossary#diary-number--diary-) of the base Diary entry and the specific transcript number that has been checked. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/transcriptions_tab_images/UTTT_5.png) 
 
@@ -110,7 +110,7 @@ The “Locking” column can display five possible options:
 
 ## Link
 
-The “Link” column contains direct links to the Diary page for that transcript. 
+The “Link” column contains direct links to the [Diary](https://github.com/midiaries/datahub/wiki/Glossary#diary) page for that transcript. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/transcriptions_tab_images/UTTT_9.png) 
 
