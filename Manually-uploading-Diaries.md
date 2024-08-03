@@ -16,7 +16,7 @@ To select a Subject with an existing Manual Profile, click the textbox on the le
 To add a Manual Profile to a Subject, click the “Add Profile” button. This will cause a new menu to appear where you can select the Subject you would like to add a Manual Profile to. 
 
 > [!TIP] 
-> You can also add a Subject by clicking on the “Maybe add one” text below the “Select from Subjects” textbox. Adding a Subject through this menu follows the same steps that are covered in the [“Adding subjects” section](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) of the [“Using the Subjects tab” wiki page] (https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab). 
+> You can also add a Subject by clicking on the “Maybe add one” text below the “Select from Subjects” textbox. Adding a Subject through this menu follows the same steps that are covered in the [“Adding subjects” section](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) of the [“Using the Subjects tab” wiki page](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_4.png)
 
