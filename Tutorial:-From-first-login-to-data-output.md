@@ -1,5 +1,3 @@
-# Tutorial: From first login to data output 
-
 This tutorial will cover the steps necessary to go from initially logging into the MiDRF Admin Portal to downloading transcripts and reports for your data. 
 
 This tutorial assumes that you already have at least one participant with at least one recording that you will be manually uploading. If you are interested in collecting data remotely with your own version of the MiDRF mobile app, you can learn more about how to set that up on the help page for [the MiDRF App-Builder](LINK HERE). 
