@@ -13,7 +13,7 @@ Once you have deployed the [frontend](LINK HERE) and [backend](LINK HERE) server
 
 After logging in, click on the Subjects tab in the lefthand sidebar to bring up the Subjects page. 
 
-PICTURE
+![Screenshot of the MiDRF home page with an orange arrow pointing to the Subjects tab](datahub/midrf_wiki_assets/tutorial_images/Tutorial_1.png)
 
 At the button of the Subjects page, click on the “Add Subject” button. This will bring up the “Add a Subject” sub-window. 
 
