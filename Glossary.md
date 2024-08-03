@@ -30,6 +30,6 @@
 
 * A Diary is the whole data object for a dated entry in the MI Diaries Research Framework; this includes the audio files, the transcripts, the metadata, and any other associated files (such as images). 
 
-### Diary Number / Diary # 
+### Diary Number / Diary <span>#</span> 
 
 * The Diary Number of a Diary is set based on the date the Diary was recorded and the number of recordings for that Subject on that date. 
