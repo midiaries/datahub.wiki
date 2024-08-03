@@ -9,14 +9,14 @@ The first step to manually upload an audio file on the “Quick Add: Diary” pa
 > [!NOTE] 
 > Subjects with Manual Profiles are simply Subjects that have at least one manually uploaded Diary associated with their profile. Otherwise, there is no difference between Subjects with Participant-created Profiles and Subjects with Manual Profiles.  
 
-To select a Subject with an existing Manual Profile, click the textbox on the left-hard side of the menu pane. To find a specific Subject, you can either type their Subject ID (SID) into the textbox or scroll through the dropdown menu to locate their SID. Once you have located the Subject for the file you are uploading, click on their SID in the dropdown menu. 
+To select a Subject with an existing Manual Profile, click the textbox on the left-hard side of the menu pane. To find a specific Subject, you can either type their [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) into the textbox or scroll through the dropdown menu to locate their SID. Once you have located the Subject for the file you are uploading, click on their SID in the dropdown menu. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_3.png)
 
 To add a Manual Profile to a Subject, click the “Add Profile” button. This will cause a new menu to appear where you can select the Subject you would like to add a Manual Profile to. 
 
 > [!TIP] 
-> You can also add a Subject by clicking on the “Maybe add one” text below the “Select from Subjects” textbox. Adding a Subject through this menu follows the same steps that are covered in the [“Adding subjects” section](HYPERLINK HERE) of the [“Using the Subjects tab” wiki page] (HYPERLINK HERE). 
+> You can also add a Subject by clicking on the “Maybe add one” text below the “Select from Subjects” textbox. Adding a Subject through this menu follows the same steps that are covered in the [“Adding subjects” section](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) of the [“Using the Subjects tab” wiki page] (https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_4.png)
 
@@ -45,7 +45,7 @@ Clicking the “Diary Date” field will cause a calendar to appear that allows 
 Clicking on the “Select file(s)” field will allow you to select the audio and/or image files that are associated with the Subject and Date you have chosen. 
 
 > [!NOTE] 
-> Any audio file type can be uploaded, but they will be converted to `WAV` and `MP3` by the backend.
+> Any audio file type can be uploaded, but they will be converted to `.wav` and `.mp3` by the backend.
 
 > [!NOTE] 
 > If you accidentally select files other than the ones you wish to upload, you can either click the “X” button that appears on the right-hand side of the field to clear the files or click the “Select file(s)” field again to make a new selection that will overwrite the previous selection. 
