@@ -12,7 +12,7 @@ To begin adding a Subject in the Subjects tab, click on the “Add Subject” bu
 This will open the “Add a Subject” menu which has four separate pages listed at the top: “Info”, “Bio/Demo”, “Coding”, and “Comments”. Each of these pages will be covered individually in the sections below. 
 
 > [!NOTE] 
-> A Subject profile needs either a Subject ID or a first name, last name, and email to be saved. 
+> A Subject profile needs either [a Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) or a first name, last name, and email to be saved. 
 
 
 ## Adding Subjects: Info 
@@ -21,16 +21,16 @@ The first page displayed in the “Add a Subject” menu is the “Info” page,
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_3.png) 
 
-The “Hide Subject?” toggle button in the top right controls whether the Subject is hidden on the main Subjects page. If this button is toggled to be on, then the Subject will only appear on the main Subjects page and in Subject searches if [the search bar is toggled to show hidden subjects](HYPERLINK HERE). 
+The “Hide Subject?” toggle button in the top right controls whether the Subject is hidden on the main Subjects page. If this button is toggled to be on, then the Subject will only appear on the main Subjects page and in Subject searches if the search bar is toggled to show hidden subjects. 
 
 > [!NOTE] 
 > Hiding a Subject only affects the results of the Subjects tab. The audio files associated with the Subject will still appear elsewhere. [Audio files can be hidden using the Diaries tab](HYPERLINK HERE).  
 
-The “Subject ID” text field is used to assign a unique identifier to the Subject’s profile. The text field will allow any combination of numbers, letters, and symbols, but it will not allow you to assign a Subject a Subject ID (SID) that is already associated with another profile. If the SID is already associated with another profile, a warning will appear below the text field and you will not be able to save the profile. 
+The “Subject ID” text field is used to assign a unique identifier to the Subject’s profile. The text field will allow any combination of numbers, letters, and symbols, but it will not allow you to assign a Subject a SID that is already associated with another profile. If the SID is already associated with another profile, a warning will appear below the text field and you will not be able to save the profile. 
 
-Clicking the text “Click to save and assign next SID” underneath the “Subject ID” text field will generate the next available SID based on the settings you specified in the [backend `.env` configuration file](HYPERLINK HERE); e.g. TEST-001. 
+Clicking the text “Click to save and assign next SID” underneath the “Subject ID” text field will generate the next available SID based on the settings you specified in the [backend `.env` configuration file](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#backend); e.g. TEST-001. 
 
-The “Confirmation Status?” field is a dropdown menu that allows you to select if a Subject should be labelled as “Confirmed”, “Ignore/Discard”, or “Duplicate”. Leaving this field blank causes the Subject to appear as having no status. These options change the symbol displayed for that Subject in [the Status column of the Subject search page](HYPERLINK HERE). 
+The “Confirmation Status?” field is a dropdown menu that allows you to select if a Subject should be labelled as “Confirmed”, “Ignore/Discard”, or “Duplicate”. Leaving this field blank causes the Subject to appear as having no status. These options change the symbol displayed for that Subject in the Status column of the Subject search page. 
 
 > [!NOTE] 
 > Setting a Subject’s “Participant Category” is required if their status is set to “Confirmed”. 
@@ -50,7 +50,7 @@ Once you are finished adding the information that you would like to, you can pre
 
 ## Adding Subjects: Bio/Demo 
 
-If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](LINK HERE), then the Bio/Demo pane of the “Add a Subject” window is the location that stores the information provided by the participant during sign-up. 
+If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then the Bio/Demo pane of the “Add a Subject” window is the location that stores the information provided by the participant during sign-up. 
 
 The information in the Bio/Demo pane can also be edited or added manually. 
 
@@ -124,7 +124,7 @@ If you would like to edit the information of a Subject that has already been cre
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_10.png)  
  
-The information that can be edited for an existing Subject is the same as the information for [Adding a Subject](HYPERLINK HERE). 
+The information that can be edited for an existing Subject is the same as the information for [Adding a Subject](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info). 
 
 To delete a Subject from your database, press the red trashcan icon. This will cause a menu to appear that asks you to confirm that you would like to delete the entry for that Subject.  
 
@@ -139,20 +139,20 @@ The “Subject Details” page can be opened for a Subject by clicking the “Vi
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_12.png)   
 
-The “Subject Details” page displays the information that is stored in that Subject’s profile. Additionally, users with roles that allow editing can click the “Edit Details” button in the top right to bring up the [“Edit Subject” window](HYPERLINK HERE). 
+The “Subject Details” page displays the information that is stored in that Subject’s profile. Additionally, users with roles that allow editing can click the “Edit Details” button in the top right to bring up the [“Edit Subject” window](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#editing-subject-information). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_13.png)   
  
 
 # Updating Subject profiles that are generated by mobile or browser sign-ups 
 
-If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](LINK HERE), then a Subject profile will be created for the participant in your Admin Portal after they complete the sign-up form.  
+If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then a Subject profile will be created for the participant in your Admin Portal after they complete the sign-up form.  
 
 Information from the sign-up form will be used to fill in parts of the Info pane and Bio/Demo pane of the Subject profile; however, some fields will need to be manually updated. 
 
 The Info pane will already have data for the “First Name”, “Last Name”, “Email”, and “Consented?” fields based on the information provided by the participant on the sign-up form. 
 
-The “Subject ID”, “Confirmation Status?”, “Participant Category”, and “Payment To” fields will need to be updated manually. You can read more about these fields in the [Adding Subjects: Info documentation](LINK HERE). 
+The “Subject ID”, “Confirmation Status?”, “Participant Category”, and “Payment To” fields will need to be updated manually. You can read more about these fields in the [Adding Subjects: Info documentation](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info). 
 
 The Bio/Demo pane will include all the demographic information provided by the participant on the sign-up form. We recommend using the Coding pane to update information about the Subject, instead of directly editing the participant provided answers in the Bio/Demo pane. 
 
