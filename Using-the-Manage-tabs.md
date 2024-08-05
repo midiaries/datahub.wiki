@@ -27,15 +27,16 @@ When you click the pencil icon on the Participant Categories display table or cl
 
 Click the “SAVE” button at the bottom to save any changes or confirm the addition of a new category, or the “CANCEL” button to discard any changes.
 
-#Managing Payment Groups 
+# Managing Payment Groups 
 
 The Payment Group tab is used to create and manage Payment Groups: groups to which Subjects can be assigned to indicate who should receive payment for their completion of their diary recording goals. 
 
 The Payment Group viewer features a display table with four columns: 
-* “Name”: a full name for the Payment Group that is displayed in the Payment Group display and the [Edit Subjects]() “Payment To:” drop-down menu. 
-* “Short”: an abbreviated name for the Payment Group that is displayed in the [Report: Diary Duration]() table display and the [Subject Details]() viewer and editor. 
+* “Name”: a full name for the Payment Group that is displayed in the Payment Group display and the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#editing-subject-information) 
+* “Payment To:” drop-down menu. 
+* “Short”: an abbreviated name for the Payment Group that is displayed in the [Summary: Diarist Activity](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab#summary-diarist-activity) table display and the [Subject Details](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info) viewer and editor. 
 * “Enabled?” :  this column includes a checkbox which indicates if this group is assignable to new Subjects and visible on the Payment Group display table. If the box is unchecked, the Payment Group will no longer be assignable to new Subjects, although any Subject previously assigned that group will not be changed. 
-* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the Payment Group](), and the red trash can to delete the Payment Group. 
+* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the Payment Group](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#editing-or-adding-payment-groups), and the red trash can to delete the Payment Group. 
 
 The search bar at the top of the display searches both the “Name” and “Short” columns.  
 
@@ -84,14 +85,14 @@ The Users viewer a display table with five columns:
 * “Last”: The user’s last name 
 * “First”: The user's first name 
 * “Email”: The user’s email address 
-* “Role”: The user’s role(s), which controls their application permissions. The built in [User Roles]() are described below. 
-* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the User], and the red trash can to delete the User. 
+* “Role”: The user’s role(s), which controls their application permissions. The built in [User Roles](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#user-roles) are described below. 
+* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the User](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#adding-or-editing-users), and the red trash can to delete the User. 
 
 The search bar at the top of the display accepts any queries and searches all columns.  
 
-The toggle switch to the right of the search bar controls if disabled Users are displayed on the table: if the switch is set to the right, disabled Users are shown, whereas if the switch is set to the left, only enabled Users are shown. A User may be enabled or disabled through the [Edit User page](). If the toggle is set to show disabled Users, a new column appears on the right side of the table, which includes a struck through eye icon for disabled Users. 
+The toggle switch to the right of the search bar controls if disabled Users are displayed on the table: if the switch is set to the right, disabled Users are shown, whereas if the switch is set to the left, only enabled Users are shown. A User may be enabled or disabled through the [Edit User page](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#adding-or-editing-users). If the toggle is set to show disabled Users, a new column appears on the right side of the table, which includes a struck through eye icon for disabled Users. 
 
-At the bottom of the display table, there is an [ADD USER]() button. 
+At the bottom of the display table, there is an [ADD USER](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#adding-or-editing-users) button. 
  
 ## User Roles 
 
