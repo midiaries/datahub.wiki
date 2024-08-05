@@ -1,4 +1,4 @@
-Unlike the other tabs described elsewhere in the MiDRF documentation, the “Manage” sidebar button is not its own tab, but instead is a container for four other tabs: [Participant Categories](), [Payment Groups](), [Payment Categories](), and [Users](). 
+Unlike the other tabs described elsewhere in the MiDRF documentation, the “Manage” sidebar button is not its own tab, but instead is a container for four other tabs: [Participant Categories](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-participant-categories), [Payment Groups](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-payment-groups), [Pay Periods](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods), and [Users](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-users). 
 
 # Managing Participant Categories 
 
@@ -8,13 +8,13 @@ The Participant Category viewer features a display table with four columns:
 * “Name”: a full name for the Participant Category that is displayed in the Participant Category display and the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#editing-subject-information) interface. 
 * “Short”: an abbreviated name for the participant category is displayed in all of the table displays ([Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#navigating-recent-diaries), [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), [Content Finder](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#content-search)). 
 * “Enabled?” :  this column includes a checkbox which indicates if this group is assignable to new Subjects and visible on the Participant Category display table. If the box is unchecked, the Participant Category will no longer be assignable to new Subjects, although any Subject previously assigned that category will not be changed. 
-* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit a Participant Category](), and the red trash can to delete the Participant Category. 
+* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit a Participant Category](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#editing-or-adding-participant-categories), and the red trash can to delete the Participant Category. 
 
 The search bar at the top of the display searches both the “Name” and “Short” columns.  
 
 The toggle switch to the right of the search bar controls if inactive Participant Categories are shown on the display table: if the switch is set to the right, inactive categories are shown, whereas if the switch is set to the left, inactive categories are hidden. The eye icon to the left of the switch indicates this as well, as it is struck through if inactive categories are hidden. 
 
-At the bottom of the display table, there is an [ADD PARTICIPANT CATEGORY]() button. 
+At the bottom of the display table, there is an [ADD PARTICIPANT CATEGORY](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#editing-or-adding-participant-categories) button. 
 
 The MiDRF Admin Portal comes enabled with 5 default Participant Categories: Kid, Teen, Adult, Team (Internal), and Test Data (Ignore). 
 
@@ -26,6 +26,31 @@ When you click the pencil icon on the Participant Categories display table or cl
 * A text entry field labeled “Group name” for inputting the full category name. 
 
 Click the “SAVE” button at the bottom to save any changes or confirm the addition of a new category, or the “CANCEL” button to discard any changes.
+
+#Managing Payment Groups 
+
+The Payment Group tab is used to create and manage Payment Groups: groups to which Subjects can be assigned to indicate who should receive payment for their completion of their diary recording goals. 
+
+The Payment Group viewer features a display table with four columns: 
+* “Name”: a full name for the Payment Group that is displayed in the Payment Group display and the [Edit Subjects]() “Payment To:” drop-down menu. 
+* “Short”: an abbreviated name for the Payment Group that is displayed in the [Report: Diary Duration]() table display and the [Subject Details]() viewer and editor. 
+* “Enabled?” :  this column includes a checkbox which indicates if this group is assignable to new Subjects and visible on the Payment Group display table. If the box is unchecked, the Payment Group will no longer be assignable to new Subjects, although any Subject previously assigned that group will not be changed. 
+* The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the Payment Group](), and the red trash can to delete the Payment Group. 
+
+The search bar at the top of the display searches both the “Name” and “Short” columns.  
+
+The toggle switch to the right of the search bar controls if inactive Payment Groups are shown on the display table: if the switch is set to the right, inactive groups are shown, whereas if the switch is set to the left, inactive groups are hidden. 
+
+At the bottom of the display table, there is a button labeled "ADD PAYMENT GROUP" for adding new groups. 
+
+## Editing or Adding Payment Groups 
+
+When you click the pencil icon on the Payment Groups display table or click the “ADD PAYMENT GROUP” button at the bottom of the display table, a small popup window with three interactable items will open: 
+* A text entry field labeled “Short/Menu Name” for inputting the abbreviated name of the group for display in the display tables and menus mentioned above. 
+* A toggle switch labeled “Enabled” or “Disabled,” corresponding to “Enabled?” on the display table. 
+* A text entry field labeled “Group name” for inputting the full group name. 
+
+Click the “SAVE” button at the bottom to save any changes or confirm the addition of a new group, or the “CANCEL” button to discard any changes. 
 
 # Managing Pay Periods 
 
@@ -83,6 +108,7 @@ By default, Users may be assigned any combination of the five roles whose permis
 | Pay Groups             | X          | R     | R                  | X                | R/W   |
 | Pay Periods            | X          | R/W   | R/W                | X                | R/W   |
 | Users                  | X          | X     | X                  | X                | R/W   |
+
 X = No access, R = Read only, R/W = Read and Write/Edit
 
 *For both RA/GAs and Transcript Managers, the reports tab is accessible but doesn’t allow for the download of transcripts. 
