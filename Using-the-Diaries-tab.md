@@ -1,10 +1,10 @@
-# Navigating Recent Diaries
+# Navigating recent Diaries
 Clicking on the Diaries tab displays the Recent Diaries viewer, which allows you to sort and search through all uploaded diaries. The interface of the viewer includes a [search bar](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#searching-recent-diaries), a [toggle switch for showing hidden diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#showing-hidden-diaries), the main display of diaries with various [metadata columns](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#using-the-diary-display-columns), and navigation and display buttons on the bottom. To [view a specific diary](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#viewing-diaries), click the “VIEW” button on that diary’s row of the display table. 
-## Searching Recent Diaries 
+## Searching recent diaries 
 The search box in the diary viewer can be used to search through all diaries in the database. You may search by Subject ID (SID), date uploaded (in yyyy-mm-dd format, as in the “Diary #” column described below), and Participant Category. Searches must only include one of these types of queries; searches containing multiple (for example, both a SID and a date) will return no results. 
-## Showing Hidden Diaries 
+## Showing hidden diaries 
 The toggle switch to the right of the search bar controls if hidden diaries are displayed in the viewer. By default, the switch is set to hide hidden diaries, as indicated by the struck through eye icon to the left of the switch. Clicking the switch will show hidden diaries and add an additional column to the diary display with each diary’s visibility setting. Diaries may be set to hidden through the Diary Viewer. 
-## Using the Diary Display Columns 
+## Using the Diary display columns 
 By default, diaries are displayed in their upload order, not by date. You can sort the diaries by column by clicking on a column header. Clicking once will sort the diaries by the value of that column in ascending order, from smallest to largest, clicking twice will sort by descending order from largest to smallest, and clicking three times will stop sorting by the value of that column. There are seven default columns in the Recent Diaries viewer: 
 * “S”: displays two icons indicating editing status. The left icon shows a pencil if the diary editing status is set to “In Progress” and a green check mark if the status is set to “Completed.” The right icon displays a red X if there are errors in the transcript (described further in the [Viewing and Correcting Diaries]() section below), or two green check marks if the transcript has no errors. 
 * “SID”: displays the Subject ID for the participant who uploaded the diary.  
@@ -61,14 +61,14 @@ Timestamped transcripts, either text or CSV, have the same basic format, display
 
 If image files are uploaded with a Diary, they will be displayed in this section. 
 
-# Correcting Diary Transcripts
+# Correcting Diary transcripts
 If your GCP credentials are valid or a transcript is uploaded with the diary manually, the transcript viewing and editing interface will become available. To view this interface, which is hidden by default, you must click the downward facing arrow to the right of the transcript download menu of the transcript you’d like to edit.  
 
 There are two “Actions” buttons at the very top of the transcript interface: 
 * The green “MARK AS CORRECTED” button on the left adds a green “Corrected” label to the top of the transcript and marks the transcript as corrected in the [Transcriptions tab](https://github.com/midiaries/datahub/wiki/Using-the-Transcriptions-tab).   
 * The red “DELETE THIS TRANSCRIPT” button on the right irreversibly deletes the transcript. 
 
-## Transcription Block Layout 
+## Transcription block layout 
 Each “section” of a transcript is called a transcription block. Each block has (in order):  
 * A “Play Audio” button. 
 * A timestamp marking the beginning of that block. 
@@ -79,7 +79,7 @@ Each “section” of a transcript is called a transcription block. Each block h
 * A plus button to add a new transcription block after the current block. 
 * A trash button to delete that transcription block. 
 
-## Modifying Block Timestamps 
+## Modifying block timestamps 
 Timestamps are displayed in seconds, with GCS generated transcripts being precise to the tenth of a second. 
 
 The timestamps for transcription blocks must never overlap. The image below shows an example of timestamps that will create an error, as the end time of the first block is later than the start time of the next block. This error will be noted when the transcript is checked. 
@@ -101,13 +101,13 @@ THIRD TRANSCRIPTION BLOCK IMAGE
 
 To delete a block, simply click the red trash button.
 
-## Flagging Blocks to be Redacted
+## Flagging blocks to be redacted
 
 For many research projects, data won’t need to be redacted. This capability was added to MI Diaries to enable us to share anonymized audio and transcripts with external partners (the Library of Michigan), from participants who opted-in to having their data shared. For data processing of any entries with redacted components, researchers can opt to analyze the full version or the redacted version.  
 
 Click on the flag button if you want to redact a block. Blocks that are flagged are replaced with silence in audio files when you choose to [download one as a “Redacted MP3”](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#audio) and replaced with “[REDACTED]” in transcript files when you choose to download one of the [redacted transcript download options](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#transcripts).  
 
-## Validating Corrected Transcripts 
+## Validating corrected transcripts 
 
 Clicking the “CHECK” button at the top of the current transcript’s entry—located on the far-right side of the transcript number—will perform an automated validation of your transcript. 
 
