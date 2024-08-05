@@ -1,0 +1,44 @@
+# Using the Diaries Tab
+## Navigating Recent Diaries
+Clicking on the Diaries tab displays the Recent Diaries viewer, which allows you to sort and search through all uploaded diaries. The interface of the viewer includes a [search bar], a [toggle switch for showing hidden diaries], the main display of diaries with various [metadata columns], and navigation and display buttons on the bottom. To [view a specific diary], click the “VIEW” button on that diary’s row of the display table. 
+### Searching Recent Diaries 
+The search box in the diary viewer can be used to search through all diaries in the database. You may search by Subject ID (SID), date uploaded (in yyyy-mm-dd format, as in the “Diary #” column described below), and Participant Category. Searches must only include one of these types of queries; searches containing multiple (for example, both a SID and a date) will return no results. 
+### Showing Hidden Diaries 
+The toggle switch to the right of the search bar controls if hidden diaries are displayed in the viewer. By default, the switch is set to hide hidden diaries, as indicated by the struck through eye icon to the left of the switch. Clicking the switch will show hidden diaries and add an additional column to the diary display with each diary’s visibility setting. Diaries may be set to hidden through the [Diary Viewer]. 
+### Using the Diary Display Columns 
+By default, diaries are displayed in their upload order, not by date. You can sort the diaries by column by clicking on a column header. Clicking once will sort the diaries by the value of that column in ascending order, from smallest to largest, clicking twice will sort by descending order from largest to smallest, and clicking three times will stop sorting by the value of that column. There are seven default columns in the Recent Diaries viewer: 
+* “S”: displays two icons indicating editing status. The left icon shows a pencil if the diary editing status is set to “In Progress” and a green check mark if the status is set to “Completed.” The right icon displays a red X if there are errors in the transcript (described further in the [Viewing and Correcting Diaries] section below), or two green check marks if the transcript has no errors. 
+* “SID”: displays the Subject ID for the participant who uploaded the diary.  
+* “PUB”: displays “Y” if the participant has granted permission for the publication of the diary or “N” if the participant has not granted permission. 
+* “Feat”: displays a smiley face with stars for eyes if the diary has been selected to feature in the [Diary Viewer] described below.  
+* “Group”: displays the Participant Category of the diary’s Subject.  
+* “Diary #”: displays the diary’s Diary Number, which is composed of the date the diary was uploaded as well as the diary’s number out of the total number of diaries that participant uploaded on the date listed. This column will also display a landscape icon to the left of the Diary Number if the Diary includes image files. 
+* “Duration”: displays the length of the diary’s audio file. If this shows “n/a”, it means that no audio file is detected for the Diary. This can occur if a Diary is uploaded without an audio file or if the backend failed to process the uploaded file properly, indicating either an issue with the installation of the backend or with the uploaded file. 
+## Adding SIDs to New Diaries 
+If you have deployed an instance of the [MiDRF App], when a new Participant uploads a diary via the app, it will appear in the [Recent Diaries Viewer] display table with an “ADD SID” button in place of a Subject ID (SID), and “(no SID)” in its [Diary Details]. 
+To link all diaries from that Participant with an existing SID, click the “ADD SID” button in the Recent Diaries Viewer or the “EDIT PROFILE” button in Diary Details. This will also make it so that all future Diary submissions from that Participant are associated with the chosen SID. 
+This will open a window labeled “EDIT DETAILS” or “EDIT PROFILE” that allows you to select an SID for the diary from a dropdown menu of all confirmed SIDs. This window displays the first name and the email address of the Participant who uploaded the diary, as well as a searchable dropdown menu labeled “Select from Subjects”. 
+If an SID has already been generated and confirmed for the Participant through the [Subjects Tab], it should pop up in the search box when you type in the Participant’s email. If there is no confirmed SID with the same email as the Participant who uploaded the dairy, click the “Maybe add one” text below the search bar to open the [Add a Subject] interface without leaving the current page. Changing the profile will update the diary’s Share Permission but will not change its Diary Number. 
+## Viewing Diaries 
+The Diary Viewer interface is divided into four major sections: Diary Details, Audio, Transcripts, and Attachments. 
+### Diary Details 
+The first section of the viewer displays the major information associated with the diary entry, including SID, Share Permission, “Entry” (the date, diary number, and if the diary was uploaded manually or from the mobile app), the time of submission, and the duration of the recording. 
+
+If there is no SID assigned to the profile or you’d like to change which profile and SID is associated with the diary entry, click “EDIT PROFILE.” This will open the [Add SID] interface described above. 
+
+There are also two toggle switches on the right side of the Diary Details section: “Hidden?”, which toggles if the diary is hidden in the [Recent Diaries] viewer, and “Feature Diary?”, which controls if the diary is shown as featured in the “Feat” column of the [Recent Diaries] viewer. 
+
+At the bottom, there is an “Editing Status?” drop-down menu, which allows you to set the current editing status of the diary’s transcript to “Not Started,” “In Progress,” or “Completed.” This status is displayed in the first column of the [Recent Diaries] display table. 
+### Audio 
+The Audio section displays an audio player for listening to the diary’s audio, as well as a “Download audio as...” drop-down menu with a “DOWNLOAD” button next to it. 
+
+The audio player allows you to play or pause the diary’s audio, as well as adjust the volume and playback speed (by clicking the three dots on the far-right side). 
+
+The “Download audio as...” drop-down menu allows you to select the download format. You can choose to download the original audio file, a WAV version, an MP3 version, or an MP3 version with the transcription blocks that are set to be redacted in the transcript (a process described below in the [Correcting Diary Transcripts] section) set to silent. Click the “DOWNLOAD” button to download the audio in the selected format.
+ 
+### Transcripts 
+The Transcripts section will display any transcripts which have been uploaded manually or generated by Google Cloud Platforms’ (GCP) automatic speech recognition tool and also includes an interface for correcting these transcripts which is described below in the [Correcting Diary Transcripts]. 
+When a diary is first uploaded from the mobile app (or uploaded manually with the “Transcribe?” toggle switch toggled), the backend will attempt to send the diary’s audio file to GCP for automatic transcription, and the Transcripts section will display the number of times this process has been attempted/performed, as well as a short message stating the recording is being processed. If your GCP credentials are invalid, this process will never complete, and an error message will be generated at the backend. When the process does complete, the status text will update to “Processed”. 
+
+You may also click the “IMPORT A TRANSCRIPT” button in the upper right-hand corner of the Transcripts section to upload a previously created transcript. Transcript files must be in .txt format and follow a very particular format. Their first line must contain five column headers separated by a tab character: “Speaker” (for speaker number), “Header2” (for SID number), “Chunk_Start”, “Chunk_End”, and  “Chunk” (for the transcript text). Each subsequent line of the transcript should correspond to a chunk of audio and include the speaker number as a digit, SID number as a string, the start time of the chunk in seconds (precise up to a hundredth of a second), the end time of the chunk in seconds (precise up to the hundredth of a second), and finally the text as a string. Each of these pieces of information should also be separated by a tab character. A successfully uploaded transcript’s status text will display “Imported from file”. 
+
