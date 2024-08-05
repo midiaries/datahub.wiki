@@ -124,4 +124,4 @@ When you click the pencil icon on the Users display table or click the “ADD US
 
 Click the “SAVE” button at the bottom to save any changes and send a User account setup email to the specified email account if the User profile has just been created. Click the “CANCEL” button to discard any changes.  
 
-The setup email will be sent from the email account specified in the [MiDRF Backend]() environmental settings, which will include an email address in the text of the email also specified in the MiDRF Backend configuration. 
+The setup email will be sent from the email account specified in the [MiDRF Backend environmental settings](https://github.com/midiaries/datahub?tab=readme-ov-file#configuring-environments), which will include an email address in the text of the email also specified in the MiDRF Backend configuration. 
