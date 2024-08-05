@@ -1,11 +1,10 @@
-# Using the Diaries Tab
-## Navigating Recent Diaries
+# Navigating Recent Diaries
 Clicking on the Diaries tab displays the Recent Diaries viewer, which allows you to sort and search through all uploaded diaries. The interface of the viewer includes a [search bar](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#searching-recent-diaries), a [toggle switch for showing hidden diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#showing-hidden-diaries), the main display of diaries with various [metadata columns](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#using-the-diary-display-columns), and navigation and display buttons on the bottom. To [view a specific diary](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#viewing-diaries), click the “VIEW” button on that diary’s row of the display table. 
-### Searching Recent Diaries 
+## Searching Recent Diaries 
 The search box in the diary viewer can be used to search through all diaries in the database. You may search by Subject ID (SID), date uploaded (in yyyy-mm-dd format, as in the “Diary #” column described below), and Participant Category. Searches must only include one of these types of queries; searches containing multiple (for example, both a SID and a date) will return no results. 
-### Showing Hidden Diaries 
+## Showing Hidden Diaries 
 The toggle switch to the right of the search bar controls if hidden diaries are displayed in the viewer. By default, the switch is set to hide hidden diaries, as indicated by the struck through eye icon to the left of the switch. Clicking the switch will show hidden diaries and add an additional column to the diary display with each diary’s visibility setting. Diaries may be set to hidden through the Diary Viewer. 
-### Using the Diary Display Columns 
+## Using the Diary Display Columns 
 By default, diaries are displayed in their upload order, not by date. You can sort the diaries by column by clicking on a column header. Clicking once will sort the diaries by the value of that column in ascending order, from smallest to largest, clicking twice will sort by descending order from largest to smallest, and clicking three times will stop sorting by the value of that column. There are seven default columns in the Recent Diaries viewer: 
 * “S”: displays two icons indicating editing status. The left icon shows a pencil if the diary editing status is set to “In Progress” and a green check mark if the status is set to “Completed.” The right icon displays a red X if there are errors in the transcript (described further in the [Viewing and Correcting Diaries]() section below), or two green check marks if the transcript has no errors. 
 * “SID”: displays the Subject ID for the participant who uploaded the diary.  
@@ -22,9 +21,9 @@ To link all diaries from that Participant with an existing SID, click the “ADD
 This will open a window labeled “EDIT DETAILS” or “EDIT PROFILE” that allows you to select an SID for the diary from a dropdown menu of all confirmed SIDs. This window displays the first name and the email address of the Participant who uploaded the diary, as well as a searchable dropdown menu labeled “Select from Subjects”. 
 
 If an SID has already been generated and confirmed for the Participant through the [Subjects Tab](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), it should pop up in the search box when you type in the Participant’s email. If there is no confirmed SID with the same email as the Participant who uploaded the dairy, click the “Maybe add one” text below the search bar to open the [Add a Subject](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) interface without leaving the current page. Changing the profile will update the diary’s Share Permission but will not change its Diary Number. 
-## Viewing Diaries 
+# Viewing Diaries 
 The Diary Viewer interface is divided into four major sections: Diary Details, Audio, Transcripts, and Attachments. 
-### Diary Details 
+## Diary Details 
 The first section of the viewer displays the major information associated with the diary entry, including SID, Share Permission, “Entry” (the date, diary number, and if the diary was uploaded manually or from the mobile app), the time of submission, and the duration of the recording. 
 
 If there is no SID assigned to the profile or you’d like to change which profile and SID is associated with the diary entry, click “EDIT PROFILE.” This will open the [Add SID](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) interface described above. 
@@ -32,14 +31,14 @@ If there is no SID assigned to the profile or you’d like to change which profi
 There are also two toggle switches on the right side of the Diary Details section: “Hidden?”, which toggles if the diary is hidden in the [Recent Diaries] viewer, and “Feature Diary?”, which controls if the diary is shown as featured in the “Feat” column of the [Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) viewer. 
 
 At the bottom, there is an “Editing Status?” drop-down menu, which allows you to set the current editing status of the diary’s transcript to “Not Started,” “In Progress,” or “Completed.” This status is displayed in the first column of the [Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#using-the-diary-display-columns) display table. 
-### Audio 
+## Audio 
 The Audio section displays an audio player for listening to the diary’s audio, as well as a “Download audio as...” drop-down menu with a “DOWNLOAD” button next to it. 
 
 The audio player allows you to play or pause the diary’s audio, as well as adjust the volume and playback speed (by clicking the three dots on the far-right side). 
 
 The “Download audio as...” drop-down menu allows you to select the download format. You can choose to download the original audio file, a WAV version, an MP3 version, or an MP3 version with the transcription blocks that are set to be redacted in the transcript (a process described below in the [Correcting Diary Transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#correcting-diary-transcripts) section) set to silent. Click the “DOWNLOAD” button to download the audio in the selected format.
  
-### Transcripts 
+## Transcripts 
 The Transcripts section will display any transcripts which have been uploaded manually or generated by Google Cloud Platforms’ (GCP) automatic speech recognition tool and also includes an interface for correcting these transcripts which is described below in the [Correcting Diary Transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#correcting-diary-transcripts). 
 When a diary is first uploaded from the mobile app (or uploaded manually with the “Transcribe?” toggle switch toggled), the backend will attempt to send the diary’s audio file to GCP for automatic transcription, and the Transcripts section will display the number of times this process has been attempted/performed, as well as a short message stating the recording is being processed. If your GCP credentials are invalid, this process will never complete, and an error message will be generated at the backend. When the process does complete, the status text will update to “Processed”. 
 
@@ -58,18 +57,18 @@ The “Download Transcript as...” drop-down menu allows you to select a downlo
 
 Timestamped transcripts, either text or CSV, have the same basic format, displaying the SID, start timestamp, end timestamp, and text content for each transcription block. 
 
-### Attachments 
+## Attachments 
 
 If image files are uploaded with a Diary, they will be displayed in this section. 
 
-## Correcting Diary Transcripts
+# Correcting Diary Transcripts
 If your GCP credentials are valid or a transcript is uploaded with the diary manually, the transcript viewing and editing interface will become available. To view this interface, which is hidden by default, you must click the downward facing arrow to the right of the transcript download menu of the transcript you’d like to edit.  
 
 There are two “Actions” buttons at the very top of the transcript interface: 
 * The green “MARK AS CORRECTED” button on the left adds a green “Corrected” label to the top of the transcript and marks the transcript as corrected in the [Transcriptions tab](https://github.com/midiaries/datahub/wiki/Using-the-Transcriptions-tab).   
 * The red “DELETE THIS TRANSCRIPT” button on the right irreversibly deletes the transcript. 
 
-### Transcription Block Layout 
+## Transcription Block Layout 
 Each “section” of a transcript is called a transcription block. Each block has (in order):  
 * A “Play Audio” button. 
 * A timestamp marking the beginning of that block. 
@@ -80,7 +79,7 @@ Each “section” of a transcript is called a transcription block. Each block h
 * A plus button to add a new transcription block after the current block. 
 * A trash button to delete that transcription block. 
 
-### Modifying Block Timestamps 
+## Modifying Block Timestamps 
 Timestamps are displayed in seconds, with GCS generated transcripts being precise to the tenth of a second. 
 
 The timestamps for transcription blocks must never overlap. The image below shows an example of timestamps that will create an error, as the end time of the first block is later than the start time of the next block. This error will be noted when the transcript is checked. 
@@ -95,20 +94,20 @@ SECOND TRANSCRIPTION BLOCK IMAGE
 
 To ensure proper functionality of the transcript features of MiDRF, we recommend using transcription blocks that are no shorter than 60 milliseconds and no longer than 75 seconds. 
 
-### Adding and Deleting Blocks
+## Adding and Deleting Blocks
 The green plus button at the end of the block will add a new block immediately after that block. It’s important to note that the new block does not have an ending time, so you should add the appropriate time as soon as possible.
 
 THIRD TRANSCRIPTION BLOCK IMAGE
 
 To delete a block, simply click the red trash button.
 
-### Flagging Blocks to be Redacted
+## Flagging Blocks to be Redacted
 
 For many research projects, data won’t need to be redacted. This capability was added to MI Diaries to enable us to share anonymized audio and transcripts with external partners (the Library of Michigan), from participants who opted-in to having their data shared. For data processing of any entries with redacted components, researchers can opt to analyze the full version or the redacted version.  
 
 Click on the flag button if you want to redact a block. Blocks that are flagged are replaced with silence in audio files when you choose to [download one as a “Redacted MP3”](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#audio) and replaced with “[REDACTED]” in transcript files when you choose to download one of the [redacted transcript download options](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#transcripts).  
 
-### Validating Corrected Transcripts 
+## Validating Corrected Transcripts 
 
 Clicking the “CHECK” button at the top of the current transcript’s entry—located on the far-right side of the transcript number—will perform an automated validation of your transcript. 
 
