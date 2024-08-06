@@ -59,7 +59,7 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 # Managing Pay Periods 
 
-The Pay Periods tab can be used to create and manage Pay Periods: date ranges affiliated with a particular audio recording goal that can be used to evaluate if Subjects are recording sufficient audio over a given time span to receive payment.  Specifically, these ranges are used by the [Report: Diary Duration] page accessible through the [Reports](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab) tab. 
+The Pay Periods tab can be used to create and manage Pay Periods: date ranges affiliated with a particular audio recording goal that can be used to evaluate if Subjects are recording sufficient audio over a given time span to receive payment. Specifically, these ranges are used by the [Summary: Diarist Activity](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#summary-diarist-activity) page accessible through the [Reports](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab) tab. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/pay_periods_tab/pay_period_viewer.png)
 
@@ -67,7 +67,7 @@ The Pay Periods viewer includes a search bar at the top, an [Add Pay Period] but
 * “Start”: The period’s starting date 
 * “End”: The period’s ending date 
 * “Goal (Min)”: The number of minutes each Subject must record to achieve their goal and be paid for the pay period 
-* “Visible?”: this column includes a checkbox which indicates if this period is visible on the Diary Pay Periods display table and by default in the [Report: Diary Duration](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#summary-diarist-activity) page 
+* “Visible?”: this column includes a checkbox which indicates if this period is visible on the Diary Pay Periods display table and by default in the [Summary: Diarist Activity](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#summary-diarist-activity) page 
 
 The fourth column has no header, but includes two icons, a green pencil and red trash can. Click on the green pencil to [edit the Pay Period](), and the red trash can to delete the Pay Period. 
 
