@@ -22,6 +22,8 @@ The MiDRF Admin Portal comes enabled with 5 default Participant Categories: Kid,
 
 ## Editing or Adding Participant Categories 
 
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/participant_category_tab/participant_category_edit.png)
+
 When you click the pencil icon on the Participant Categories display table or click the “ADD PARTICIPANT CATEGORY” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “Short/Menu Name” for inputting the abbreviated name of the category for display in the display tables and menus mentioned above. 
 * A toggle switch labeled “Enabled” or “Disabled,” corresponding to “Enabled?” on the display table. 
@@ -50,6 +52,8 @@ At the bottom of the display table, there is a button labeled "ADD PAYMENT GROUP
 
 ## Editing or Adding Payment Groups 
 
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/payment_group_tab/payment_group_edit.png)
+
 When you click the pencil icon on the Payment Groups display table or click the “ADD PAYMENT GROUP” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “Short/Menu Name” for inputting the abbreviated name of the group for display in the display tables and menus mentioned above. 
 * A toggle switch labeled “Enabled” or “Disabled,” corresponding to “Enabled?” on the display table. 
@@ -74,6 +78,8 @@ The fourth column has no header, but includes two icons, a green pencil and red 
 The search bar searches the “Start”, “End”, and “Goal (Min)” columns, and accepts any numerical queries, as well as dates entered in the YYYY-MM-DD format (for example, “2024-06-25"). 
 
 ## Editing or Adding Pay Periods 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/pay_periods_tab/pay_period_edit.png)
 
 When you click the pencil icon on the Pay Periods display table or click the “ADD PAY PERIOD” button at the top of the display table, a small popup window with four interactable items will open: 
 * A date entry field labeled “Start Date” for inputting the period’s start date in YYYY-MM-DD format 
@@ -123,6 +129,9 @@ X = No access, R = Read only, R/W = Read and Write/Edit
 *For both RA/GAs and Transcript Managers, the reports tab is accessible but doesn’t allow for the download of transcripts. 
 
 ## Adding or Editing Users 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/users_tab/user_edit.png)
+
 When you click the pencil icon on the Users display table or click the “ADD USER” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “First Name” for inputting the first name of the User. 
 * A text entry field labeled “Last Name” for inputting the last name of the User 
