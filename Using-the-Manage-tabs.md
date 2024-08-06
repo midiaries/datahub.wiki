@@ -4,6 +4,8 @@ Unlike the other tabs described elsewhere in the MiDRF documentation, the “Man
 
 The Participant Categories tab is used to create and manage Participant Categories: the major categories used to sort Subjects for analysis or study.  
 
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/participant_category_tab/participant_category_viewer.png)
+
 The Participant Category viewer features a display table with four columns: 
 * “Name”: a full name for the Participant Category that is displayed in the Participant Category display and the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#editing-subject-information) interface. 
 * “Short”: an abbreviated name for the participant category is displayed in all of the table displays ([Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#navigating-recent-diaries), [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), [Content Finder](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#content-search)). 
@@ -31,6 +33,8 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 The Payment Group tab is used to create and manage Payment Groups: groups to which Subjects can be assigned to indicate who should receive payment for their completion of their diary recording goals. 
 
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/payment_group_tab/payment_groups_viewer.png)
+
 The Payment Group viewer features a display table with four columns: 
 * “Name”: a full name for the Payment Group that is displayed in the Payment Group display and the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#editing-subject-information) 
 * “Payment To:” drop-down menu. 
@@ -57,6 +61,8 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 The Pay Periods tab can be used to create and manage Pay Periods: date ranges affiliated with a particular audio recording goal that can be used to evaluate if Subjects are recording sufficient audio over a given time span to receive payment.  Specifically, these ranges are used by the [Report: Diary Duration] page accessible through the [Reports](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab) tab. 
 
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/pay_periods_tab/pay_period_viewer.png)
+
 The Pay Periods viewer includes a search bar at the top, an [Add Pay Period] button to the right of the search bar, a hide invisible Pay Periods toggle switch, and a display table with five columns: 
 * “Start”: The period’s starting date 
 * “End”: The period’s ending date 
@@ -80,6 +86,8 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 # Managing Users 
 
 The Users tab can be used to create and manage MiDRF Admin Portal Users: members of your research team or project with varying permissions to access and edit the data you are collecting, as well as control the various application settings described in this documentation. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/users_tab/user_viewer.png)
 
 The Users viewer a display table with five columns: 
 * “Last”: The user’s last name 
