@@ -95,18 +95,18 @@ The timestamps for transcription blocks must never overlap. The image below show
 
 Note: Transcription blocks can have overlapping timestamps if the blocks are associated with different speakers. The Spk# column can be used to change the speaker number for a given transcription block. 
 
-FIRST TRANSCRIPTION BLOCK IMAGE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/bad_timestamps.png)
 
 However, a block can have a start time identical to the previous blocks’ end time, as shown in the image below, as the backend will automatically add 1ms to the start time of the second block when the transcript is downloaded.
 
-SECOND TRANSCRIPTION BLOCK IMAGE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/good_timestamps.png)
 
 To ensure proper functionality of the transcript features of MiDRF, we recommend using transcription blocks that are no shorter than 60 milliseconds and no longer than 75 seconds. 
 
 ## Adding and Deleting Blocks
 The green plus button at the end of the block will add a new block immediately after that block. It’s important to note that the new block does not have an ending time, so you should add the appropriate time as soon as possible.
 
-THIRD TRANSCRIPTION BLOCK IMAGE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/no_stopping_time.png)
 
 To delete a block, simply click the red trash button.
 
