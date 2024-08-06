@@ -1,22 +1,32 @@
-The reports tab is divided into two sections, Viewable and Downloads. The Viewable section includes links to two tools: the [Summary]() tool and the [Content Search]() tool. [Downloads]() includes a range of download options for the entire corpus of diaries. 
+The reports tab is divided into two sections, Viewable and Downloads. The Viewable section includes links to two tools: the [Summary](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab#summary-diarist-activity) tool and the [Content Search](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab#content-search) tool. [Downloads](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab#downloads) includes a range of download options for the entire corpus of diaries. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/report_tab.png)
+
 # Summary: Diarist Activity
-The Summary: Diarist Activity page provides an interface for assessing if Subjects meet the recording time goal to be paid for a given Pay Period. Pay Periods can be created, edited, and deleted via the [Pay Periods Tab]() described further below. 
+The Summary: Diarist Activity page provides an interface for assessing if Subjects meet the recording time goal to be paid for a given Pay Period. Pay Periods can be created, edited, and deleted via the [Pay Periods Tab](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods). 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/report_diary_durations.png)
 
 Select the Pay Period you would like a report for from the dropdown menu underneath the “Report: Diary Duration” page title. You may also generate a report for all periods by selecting “ALL DATES,” the first option listed in the dropdown menu. 
 
-By default, this dropdown menu does not display Pay Periods marked as inactive through the [Pay Periods Tab](). Click the underlined “Switch to all periods” toggle text below the dropdown menu to display both active and inactive Pay Periods. 
+By default, this dropdown menu does not display Pay Periods marked as inactive through the Pay Periods tab. Click the underlined “Switch to all periods” toggle text below the dropdown menu to display both active and inactive Pay Periods. 
 
 When a report is generated, the results are displayed in a display table with seven columns: Subject ID (SID), Participant Category, the number of diaries the Subject uploaded in the given period, the total number of minutes of audio they’ve recorded, if they qualify for payment given the pay period’s goal duration, if they’ve opted in to payment, and who the payment should be directed to. 
 
 The search bar at the top of the display searches the results by SID. 
 
-The “Qualifies?” column returns a green smiley face icon if the Subject has met the goal duration or a yellow crying face icon if they have fallent short. This is calculated on the basis of if their total recording time for the specified period is equal to or greater than the goal duration for the period (NOTE: if you’ve generated a report for all periods, their total time is still compared against only the goal for one pay period for the result shown in the “Qualifies?” column). 
+The “Qualifies?” column returns a green smiley face icon if the Subject has met the goal duration or a yellow crying face icon if they have fallen short. This is calculated on the basis of if their total recording time for the specified period is equal to or greater than the goal duration for the period.
+
+> [!NOTE]
+> If you’ve generated a report for all periods, their total time is still compared against only the goal for one pay period for the result shown in the “Qualifies?” column. 
 
 The “Opt?” column displays a green money icon if the Subject has opted to receive payment, and a red circle with a line through it icon if the Subject has opted out of payment.  
 
 # Content Search
 
 Using the Content Search tool, you can search all diary transcripts for a particular keyword or combination of keywords. All search queries must have at least three characters. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/content_finder.png)
 
 By default, Content Search conducts a Boolean search. This means it splits your query by spaces into separate keywords, returning all transcription blocks that contain at least one of the keywords in your query, ignoring their order. Use a plus sign (“+”) before a keyword to require it in all search results, and a minus sign (“-”) before a keyword to exclude any transcription blocks which contain it from the search results. 
 
