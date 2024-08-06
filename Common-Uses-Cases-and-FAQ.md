@@ -2,7 +2,7 @@
 
 MiDRF may be used for a wide range of research projects, and here we describe two major use cases with instructions that you should be able to apply to your project.
  
-1. **Use case 1**: You have existing audio files you'd like to organize, add metadata to, and transcribe, and you are working alone
+1. **Use case 1**: You are working by yourself to organize, add metadata to, and transcribe an existing collection of audio recordings
     1. Follow [Setting up the MI Diaries Research Framework](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework) to initialize a local version of the MiDRF server for your own use
     2. Follow [Manually uploading Diaries](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries) to upload your existing audio recordings, being sure to [add research subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) at the same time
     3. Follow [Correcting Diary transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts) to correct ASR-generated transcripts
