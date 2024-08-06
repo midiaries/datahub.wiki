@@ -32,4 +32,8 @@
 
 ### Diary Number / Diary <span>#</span> 
 
-* The Diary Number of a Diary is set based on the date the Diary was recorded and the number of recordings for that Subject on that date. 
+* The Diary Number of a Diary is set based on the date the Diary was recorded and the number of recordings for that Subject on that date.
+
+### Users
+
+* Members of your research team or project with varying permissions to access and edit the data you are collecting, as well as control the various application settings.
