@@ -9,7 +9,7 @@ The search box in the diary viewer can be used to search through all diaries in 
 The toggle switch to the right of the search bar controls if hidden diaries are displayed in the viewer. By default, the switch is set to hide hidden diaries, as indicated by the struck through eye icon to the left of the switch. Clicking the switch will show hidden diaries and add an additional column to the diary display with each diary’s visibility setting. Diaries may be set to hidden through the Diary Viewer. 
 ## Using the Diary display columns 
 By default, diaries are displayed in their upload order, not by date. You can sort the diaries by column by clicking on a column header. Clicking once will sort the diaries by the value of that column in ascending order, from smallest to largest, clicking twice will sort by descending order from largest to smallest, and clicking three times will stop sorting by the value of that column. There are seven default columns in the Recent Diaries viewer: 
-* “S”: displays two icons indicating editing status. The left icon shows a pencil if the diary editing status is set to “In Progress” and a green check mark if the status is set to “Completed.” The right icon displays a red X if there are errors in the transcript (described further in the [Viewing and Correcting Diaries]() section below), or two green check marks if the transcript has no errors. 
+* “S”: displays two icons indicating editing status. The left icon shows a pencil if the diary editing status is set to “In Progress” and a green check mark if the status is set to “Completed.” The right icon displays a red X if there are errors in the transcript (described further in the [Correcting Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts) section below), or two green check marks if the transcript has no errors. 
 * “SID”: displays the Subject ID for the participant who uploaded the diary.  
 * “PUB”: displays “Y” if the participant has granted permission for the publication of the diary or “N” if the participant has not granted permission. 
 * “Feat”: displays a smiley face with stars for eyes if the diary has been selected to feature in the [Diary Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) described below.  
@@ -17,17 +17,20 @@ By default, diaries are displayed in their upload order, not by date. You can so
 * “Diary #”: displays the diary’s Diary Number, which is composed of the date the diary was uploaded as well as the diary’s number out of the total number of diaries that participant uploaded on the date listed. This column will also display a landscape icon to the left of the Diary Number if the Diary includes image files. 
 * “Duration”: displays the length of the diary’s audio file. If this shows “n/a”, it means that no audio file is detected for the Diary. This can occur if a Diary is uploaded without an audio file or if the backend failed to process the uploaded file properly, indicating either an issue with the installation of the backend or with the uploaded file. 
 ## Adding SIDs to New Diaries 
-If you have deployed an instance of the [MiDRF App], when a new Participant uploads a diary via the app, it will appear in the [Recent Diaries Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) display table with an “ADD SID” button in place of a Subject ID (SID), and “(no SID)” in its [Diary Details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#diary-details). 
+If you have deployed an instance of the [MiDRF App](), when a new Participant uploads a diary via the app, it will appear in the [Recent Diaries Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) display table with an “ADD SID” button in place of a Subject ID (SID), and “(no SID)” in its [Diary Details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#diary-details). 
 
 To link all diaries from that Participant with an existing SID, click the “ADD SID” button in the Recent Diaries Viewer or the “EDIT PROFILE” button in Diary Details. This will also make it so that all future Diary submissions from that Participant are associated with the chosen SID. 
 
 This will open a window labeled “EDIT DETAILS” or “EDIT PROFILE” that allows you to select an SID for the diary from a dropdown menu of all confirmed SIDs. This window displays the first name and the email address of the Participant who uploaded the diary, as well as a searchable dropdown menu labeled “Select from Subjects”. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/profile_edit_screen.png)
 
 If an SID has already been generated and confirmed for the Participant through the [Subjects Tab](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), it should pop up in the search box when you type in the Participant’s email. If there is no confirmed SID with the same email as the Participant who uploaded the dairy, click the “Maybe add one” text below the search bar to open the [Add a Subject](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) interface without leaving the current page. Changing the profile will update the diary’s Share Permission but will not change its Diary Number. 
 # Viewing Diaries 
 The Diary Viewer interface is divided into four major sections: Diary Details, Audio, Transcripts, and Attachments. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/diary_viewer.png)
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/diary_attachments_section.png)
 
 ## Diary Details 
 The first section of the viewer displays the major information associated with the diary entry, including SID, Share Permission, “Entry” (the date, diary number, and if the diary was uploaded manually or from the mobile app), the time of submission, and the duration of the recording. 
@@ -47,7 +50,13 @@ The “Download audio as...” drop-down menu allows you to select the download 
 ## Transcripts 
 The Transcripts section will display any transcripts which have been uploaded manually or generated by Google Cloud Platforms’ (GCP) automatic speech recognition tool and also includes an interface for correcting these transcripts which is described below in the [Correcting Diary Transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#correcting-diary-transcripts). 
 
-When a diary is first uploaded from the mobile app (or uploaded manually with the “Transcribe?” toggle switch toggled), the backend will attempt to send the diary’s audio file to GCP for automatic transcription, and the Transcripts section will display the number of times this process has been attempted/performed, as well as a short message stating the recording is being processed. If your GCP credentials are invalid, this process will never complete, and an error message will be generated at the backend. When the process does complete, the status text will update to “Processed”. 
+When a diary is first uploaded from the mobile app (or uploaded manually with the “Transcribe?” toggle switch toggled), the backend will attempt to send the diary’s audio file to GCP for automatic transcription, and the Transcripts section will display the number of times this process has been attempted/performed, as well as a short message stating the recording is being processed. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/transcript_processing.png)
+
+If your GCP credentials are invalid, this process will never complete, and an error message will be generated at the backend. When the process does complete, the status text will update to “Processed”. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/transcript_processed.png)
 
 You may also click the “IMPORT A TRANSCRIPT” button in the upper right-hand corner of the Transcripts section to upload a previously created transcript. Transcript files must be in .txt format and follow a very particular format. Their first line must contain five column headers separated by a tab character: “Speaker” (for speaker number), “Header2” (for SID number), “Chunk_Start”, “Chunk_End”, and  “Chunk” (for the transcript text). Each subsequent line of the transcript should correspond to a chunk of audio and include the speaker number as a digit, SID number as a string, the start time of the chunk in seconds (precise up to a hundredth of a second), the end time of the chunk in seconds (precise up to the hundredth of a second), and finally the text as a string. Each of these pieces of information should also be separated by a tab character. A successfully uploaded transcript’s status text will display “Imported from file”. 
 
@@ -123,6 +132,8 @@ Clicking the “CHECK” button at the top of the current transcript’s entry�
 A status indicator is located to the left of the “CHECK” button. Before the transcript has been validated, it is orange and reads “Needs Validation.” Once the “CHECK” button has been clicked, if there are no further errors, it will turn green and read “Validated.” If changes are made to the transcript after it has been validated, the status indicator will turn pale blue and read “Changed”. If there are any errors or warnings, the indicator will turn red and specify the number of each. 
 
 This validation will return errors if there are words in the transcript that are not included in the Dictionary, if there are overlapping or otherwise incorrect timestamps, or if there are any other formatting issues. It will also return warnings for possible mistakes, like empty blocks. Notably, however, validation will not correct inaccuracies in the transcription. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/errors_and_warnings.png)
 
 Errors are displayed with start time stamps that are interactive links which will take you to the offending block in the transcript, as well as the type of error/warning, the offending component of the block, and a description of the actions needed to resolve the error/warning. 
 
