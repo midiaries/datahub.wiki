@@ -4,9 +4,10 @@ MiDRF may be used for a wide range of research projects, and here we describe tw
  
 1. **Use case 1**: You are working by yourself to organize, add metadata to, and transcribe an existing collection of audio recordings
     1. Follow [Setting up the MI Diaries Research Framework](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework) to initialize a local version of the MiDRF server for your own use
-    2. Follow [Manually uploading Diaries](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries) to upload your existing audio recordings, being sure to [add research subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) at the same time
-    3. Follow [Correcting Diary transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts) to correct ASR-generated transcripts
-    4. Download resulting transcriptions and audio for analysis
+    2. Follow [Using the Manage tabs](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs) to add appropriate [Participant Categories](https://github.com/midiaries/datahub/wiki/Glossary#participant-category) for analysis
+    3. Follow [Manually uploading Diaries](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries) to upload your existing audio recordings, being sure to [add research subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-manually) at the same time
+    4. Follow [Correcting Diary transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts) to correct ASR-generated transcripts
+    5. Download resulting transcriptions and audio for analysis
 2. **Use case 2**: You are working in a team to conduct a study collecting audio submitted from participants
     1. Find an IT person to work with you in setting up the server and launching the collection app
     2. Follow [Setting up the MI Diaries Research Framework](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework) with your IT person to set up a public MiDRF server instance
