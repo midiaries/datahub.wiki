@@ -26,7 +26,7 @@ The “Opt?” column displays a green money icon if the Subject has opted to re
 
 Using the Content Search tool, you can search all diary transcripts for a particular keyword or combination of keywords. All search queries must have at least three characters. 
 
-![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/content_search.png)
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/content_search_w_query.png)
 
 By default, Content Search conducts a Boolean search. This means it splits your query by spaces into separate keywords, returning all transcription blocks that contain at least one of the keywords in your query, ignoring their order. Use a plus sign (“+”) before a keyword to require it in all search results, and a minus sign (“-”) before a keyword to exclude any transcription blocks which contain it from the search results. 
 
@@ -37,12 +37,18 @@ Content Search can also be set to search by regular expressions (RegEx). This ca
 
 To only include Transcripts whose Editing Statuses’ have been set to “Completed” (through [Diary Details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#diary-details)) in your search results, check the checkbox labeled “Comp” to the right of the RegEx checkbox. 
 
-![](midrf_wiki_assets/report_tab/content_search_w_query.png)
+All transcription blocks which match the search query are returned to the Content Search display table, with columns corresponding to the resulting transcription block’s SID, Participant Category, start timestamp, end timestamp, and content. The results can be sorted by any of these columns by clicking any column’s header. On the far right of the table, each transcription block result has a “VIEW” button which will open a new tab with the [Diary Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) page for the diary the transcription block is in. If a diary has multiple transcripts, results from all of that diary’s transcripts will be returned for the search, not just from the most recent or corrected transcript.
 
-](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/content_search_w_query.png)
-All transcription blocks which match the search query are returned to the Content Finder display table, with columns corresponding to the resulting transcription block’s SID, Participant Category, start timestamp, end timestamp, and content. The results can be sorted by any of these columns by clicking any column’s header. On the far right of the table, each transcription block result has a “VIEW” button which will open a new tab with the [Diary Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) page for the diary the transcription block is in.  
-
-If a diary has multiple transcripts, results from all of that diary’s transcripts will be returned for the search, not just from the most recent or corrected transcript.
+The "DOWNLOAD" button can be used to download an excel (.xls) format file with the resulting transcription blocks organized into nine columns: 
+* "SID": the SID of the diary
+* "Diary": the Diary # of the diary with the transcription block
+* "Duration": the duration of the Diary
+* "Status": editing status of Diary set in [Diary details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#diary-details)
+* "Category": the participant category of the Diary
+* "Start": starting timestamp of transcription block
+* "End": ending timestamp of transcription block
+* "Content": text content of transcription block
+* "link": a link to the Diary with the transcription block
 
 # Downloads
 Seven corpus download options are available from the Downloads section. 
