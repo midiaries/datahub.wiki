@@ -4,7 +4,7 @@ The app provides a simple interface for registered research participants to reco
 
 # App Functionality and Layout
 
-## Signing in and Managing Profiles
+## Signing in and managing profiles
 
 Users of the MiDRF App (from here on referred to as Participants) may create and manage multiple profiles on the same mobile device. When a Participant first downloads the app, they will be presented with a blank profile dashboard. In order to start recording Diaries, they will need to create a profile.  
 
@@ -19,7 +19,7 @@ To create a profile, they will need to enter their first name, last name, and em
 
 The creation of a new Participant profile will NOT create a new Subject ID (SID) in the MiDRF Admin Portal. Instead, it will create a new entry in the [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab) tab of the portal without an SID. You can then confirm and assign an SID to their profile via the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info) interface.
 
-## Main Pages
+## Main pages
 
 After creating or signing in to a selected profile, Participants have access to four main pages by default: 
 * The Recording page, which allows Participants to record and upload audio with an associated image file (if image uploading is enabled). 
@@ -61,7 +61,7 @@ The center vertical section of the App-Builder interface is composed of the App-
 
 The rightmost panel of the screen displays an interactive demo of the customized MiDRF App, displaying any visual changes you’ve made using the tools below. You can interact with the demo by clicking on the screen, which provides demo versions of each of the [four major app pages described above](https://github.com/midiaries/datahub/wiki/MiDRF-App-Builder#Main-Pages). Otherwise, you can click on the arrows below the screen to move through the pages sequentially, moving from Profile Selection -> Dashboard -> Recording -> Progress Bar -> Statistics -> History, and then repeating. 
 
-## Using the Color Selector
+## Using the color selector
 
 The Color Selector tool is used to set the application color theme, and itself is split into three major settings: Main Colors, Text Colors, and Additional Colors. There is also a section for Additional Settings. 
 
@@ -89,7 +89,7 @@ The favorite button color selector controls what color the favorite button icon 
 
 This subsection includes the “Reset Colors” button, which resets the app’s colors to the default color palette. 
 
-## Uploading Images for Logos and Icons 
+## Uploading images for logos and icons 
 
 The Image Upload tool can be used to upload images for several components of the app. Only images in .png and .jpg format can be uploaded. 
 * “Brand Logo”: The logo displayed at the top of the app. Should be high resolution. 
@@ -103,11 +103,11 @@ The Image Upload tool can be used to upload images for several components of the
 * “Application Icon”: The mobile home screen icon. After one is uploaded, an onscreen cropping tool will pop up, as the image should be square to work optimally. 
 * “Background Image”: If uploaded, this image is displayed instead of the primary application color for the app background. 
 
-## Selecting a Font 
+## Selecting a font 
 
 The Font Selector tool is used to select the app’s font. One of seven default fonts can be selected (Arial, Times, Courier, Lato, Open Sans, Roboto Slab, or Roboto), or a new font can be uploaded as a .ttf file. 
 
-## Enabling/Disabling Default Features
+## Enabling/Disabling default features
 
 The Features tool can be used to disable four features enabled by default.  
 
@@ -117,7 +117,7 @@ Disable Photo Upload if you do not want Participants to be able to submit pictur
 
 Disable In-app Sign-up if you’d like to manage participant signups through an external form. If you disable In-app Sign-up, an additional option for adding a Sign-up URL will be added to the [Configuration tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#managing-app-configuration). 
 
-## Managing App Configuration 
+## Managing app configuration 
 
 The Configuration tool has two labeled text entry forms visible by default. If you have already launched your backend server, both of these values should be available in the [.env file of the backend server](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#backend). 
 
@@ -127,11 +127,11 @@ The Configuration tool has two labeled text entry forms visible by default. If y
 
 If you have disabled In-app Sign-up using the [Features tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features), a third labeled text field, “Sign-up URL”, will become visible. Insert the URL of your external sign-up form here. 
 
-## Setting App Identifiers 
+## Setting app identifiers 
 The Identifiers tool includes three labeled text entry forms. The first two should be set by whoever is responsible for deploying the mobile app. 
 * “Android Application ID”: The application ID used to identify and distribute the specific MiDRF App instance on Android devices and the Google play store. 
 * “Apple Application ID”: The application ID used to identify and distribute the specific MiDRF App instance on Apple devices and the Apple store. 
 * “Application Name”: The application name displayed after deployment. 
 
-## Generating Your App Code 
+## Generating your app code 
 Once you have finished the steps above, click the Build App button at the bottom of the lefthand menu. This will generate a downloadable .zip file with the code for your MiDRF App according to the settings you specified in the previous steps.  
