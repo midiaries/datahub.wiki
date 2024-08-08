@@ -242,6 +242,8 @@ DONE  Compiled successfully in 5738ms
 * Run `yarn install` in both directories 
   * Run `yarn sequelize:db migrate` in your admin-backend directory to ensure your database is updated with any additional columns or formatting 
 
+* Re-update your mySQL server settings to allow for report generation by opening a client command line with access to your mySQL server and running the following command: `SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode, 'ONLY_FULL_GROUP_BY',''));` 
+
 * Cross check the`example.env` files provided in each directory against your .env files for each to make sure there are no new configuration settings you need to include 
   * Add any new configuration settings if there are 
 
