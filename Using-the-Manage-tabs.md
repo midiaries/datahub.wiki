@@ -20,7 +20,7 @@ At the bottom of the display table, there is an [ADD PARTICIPANT CATEGORY](https
 
 The MiDRF Admin Portal comes enabled with 5 default Participant Categories: Kid, Teen, Adult, Team (Internal), and Test Data (Ignore). 
 
-## Editing or Adding Participant Categories 
+## Editing or adding Participant Categories 
 
 When you click the pencil icon on the Participant Categories display table or click the “ADD PARTICIPANT CATEGORY” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “Short/Menu Name” for inputting the abbreviated name of the category for display in the display tables and menus mentioned above. 
@@ -50,7 +50,7 @@ The toggle switch to the right of the search bar controls if inactive Payment Gr
 
 At the bottom of the display table, there is a button labeled "ADD PAYMENT GROUP" for adding new groups. 
 
-## Editing or Adding Payment Groups 
+## Editing or adding Payment Groups 
 
 When you click the pencil icon on the Payment Groups display table or click the “ADD PAYMENT GROUP” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “Short/Menu Name” for inputting the abbreviated name of the group for display in the display tables and menus mentioned above. 
@@ -77,7 +77,7 @@ The fourth column has no header, but includes two icons, a green pencil and red 
 
 The search bar searches the “Start”, “End”, and “Goal (Min)” columns, and accepts any numerical queries, as well as dates entered in the YYYY-MM-DD format (for example, “2024-06-25"). 
 
-## Editing or Adding Pay Periods 
+## Editing or adding Pay Periods 
 
 When you click the pencil icon on the Pay Periods display table or click the “ADD PAY PERIOD” button at the top of the display table, a small popup window with four interactable items will open: 
 * A date entry field labeled “Start Date” for inputting the period’s start date in YYYY-MM-DD format 
@@ -108,7 +108,7 @@ The toggle switch to the right of the search bar controls if disabled Users are 
 
 At the bottom of the display table, there is an [ADD USER](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#adding-or-editing-users) button. 
  
-## User Roles 
+## User roles 
 
 By default, Users may be assigned any combination of the five roles whose permissions are described in the table below. These roles reflect how user permissions were originally assigned in the MI Diaries project and may be editable in future versions. 
 
@@ -128,7 +128,7 @@ X = No access, R = Read only, R/W = Read and Write/Edit
 
 *For both RA/GAs and Transcript Managers, the reports tab is accessible but doesn’t allow for the download of transcripts. 
 
-## Adding or Editing Users 
+## Editing or adding Users 
 
 When you click the pencil icon on the Users display table or click the “ADD USER” button at the bottom of the display table, a small popup window with three interactable items will open: 
 * A text entry field labeled “First Name” for inputting the first name of the User. 
