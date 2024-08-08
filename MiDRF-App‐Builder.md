@@ -10,7 +10,7 @@ IMAGE OF PROFILE DASHBOARD HERE
 
 Users of the MiDRF App (from here on referred to as Participants) may create and manage multiple profiles on the same mobile device. When a Participant first downloads the app, they will be presented with a blank profile dashboard. In order to start recording Diaries, they will need to create a profile.  
 
-To create a profile, they will need to enter their first name, last name, and email. After this, if you have [In-app Sign-up enabled](), they will be taken to an in-app sign-up form requesting their first name, last name, and email. If In-app Sign-up is disabled, they will be redirected for signup to the [Sign-up URL provided via the Configuration tool]().  
+To create a profile, they will need to enter their first name, last name, and email. After this, if you have [In-app Sign-up enabled](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features), they will be taken to an in-app sign-up form requesting their first name, last name, and email. If In-app Sign-up is disabled, they will be redirected for signup to the [Sign-up URL provided via the Configuration tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#managing-app-configuration).  
 
 > [!NOTE]
 > If you opt to use an external signup form, the Participant’s profile will be created after the Participant clicks the external signup link, regardless of if they completed the external form correctly.
@@ -29,7 +29,7 @@ After creating or signing in to a selected profile, Participants have access to 
 * The Statistics page*, which displays the profile’s current goal streak, best goal streak, total contribution in minutes of audio, and longest recording in minutes. 
 * The History page, which displays a list of the profile’s previous recordings, allowing the Participant to listen to them, share them, and mark favorites. 
 
-*These pages may be disabled through the [Features]() section of the App-Builder.
+*These pages may be disabled through the [Features](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features) section of the App-Builder.
 
 ### Uploading Diaries
 
@@ -105,11 +105,11 @@ The Font Selector tool is used to select the app’s font. One of seven default 
 
 The Features tool can be used to disable four features enabled by default.  
 
-Two of these are options described in the [Main Pages]() section above: the Progress Bar page and the Statistics page, which are primarily useful if you are using MiDRF [Pay Periods](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods) and recording goals to incentivize Diary submissions. 
+Two of these are options described in the [Main Pages](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#main-pages) section above: the Progress Bar page and the Statistics page, which are primarily useful if you are using MiDRF [Pay Periods](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods) and recording goals to incentivize Diary submissions. 
 
 Disable Photo Upload if you do not want Participants to be able to submit pictures along with their diary entries. 
 
-Disable In-app Sign-up if you’d like to manage participant signups through an external form. If you disable In-app Sign-up, an additional option for adding a Sign-up URL will be added to the [Configuration tool](). 
+Disable In-app Sign-up if you’d like to manage participant signups through an external form. If you disable In-app Sign-up, an additional option for adding a Sign-up URL will be added to the [Configuration tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#managing-app-configuration). 
 
 ## Managing App Configuration 
 
@@ -119,7 +119,7 @@ The Configuration tool has two labeled text entry forms visible by default. If y
    * Ex. “https://yourservername.edu” 
 * “Form Secret”: a code for granting the diary app access to the backend server, which can be generated during app creation using the “Generate” button. 
 
-If you have disabled In-app Sign-up using the [Features tool](), a third labeled text field, “Sign-up URL”, will become visible. Insert the URL of your external sign-up form here. 
+If you have disabled In-app Sign-up using the [Features tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features), a third labeled text field, “Sign-up URL”, will become visible. Insert the URL of your external sign-up form here. 
 
 ## Setting App Identifiers 
 The Identifiers tool includes three labeled text entry forms. The first two should be set by whoever is responsible for deploying the mobile app. 
