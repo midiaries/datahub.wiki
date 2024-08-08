@@ -112,7 +112,7 @@ However, a block can have a start time identical to the previous blocks’ end t
 
 To ensure proper functionality of the transcript features of MiDRF, we recommend using transcription blocks that are no shorter than 60 milliseconds and no longer than 75 seconds. 
 
-## Adding and Deleting Blocks
+## Adding and deleting blocks
 The green plus button at the end of the block will add a new block immediately after that block. It’s important to note that the new block does not have an ending time, so you should add the appropriate time as soon as possible.
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/no_stopping_time.png)
