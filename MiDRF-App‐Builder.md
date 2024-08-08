@@ -6,9 +6,9 @@ The app provides a simple interface for registered research participants to reco
 
 ## Signing in and Managing Profiles
 
-![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/profile_dashboard.png)
-
 Users of the MiDRF App (from here on referred to as Participants) may create and manage multiple profiles on the same mobile device. When a Participant first downloads the app, they will be presented with a blank profile dashboard. In order to start recording Diaries, they will need to create a profile.  
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/profile_dashboard.png)
 
 To create a profile, they will need to enter their first name, last name, and email. After this, if you have [In-app Sign-up enabled](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features), they will be taken to an in-app sign-up form requesting their first name, last name, and email. If In-app Sign-up is disabled, they will be redirected for signup to the [Sign-up URL provided via the Configuration tool](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#managing-app-configuration).  
 
@@ -21,13 +21,13 @@ The creation of a new Participant profile will NOT create a new Subject ID (SID)
 
 ## Main Pages
 
-![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/dashboard.png)
-
 After creating or signing in to a selected profile, Participants have access to four main pages by default: 
 * The Recording page, which allows Participants to record and upload audio with an associated image file (if image uploading is enabled). 
 * The Progress Bar page*, which displays how many minutes the profile has recorded during the current pay period. 
 * The Statistics page*, which displays the profile’s current goal streak, best goal streak, total contribution in minutes of audio, and longest recording in minutes. 
 * The History page, which displays a list of the profile’s previous recordings, allowing the Participant to listen to them, share them, and mark favorites. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/four_pages.png)
 
 *These pages may be disabled through the [Features](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features) section of the App-Builder.
 
@@ -46,7 +46,7 @@ However, as with the backend, successful deployment of a MiDRF app will most lik
 
 ## Navigating the App-Builder
 
-![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/navigation.png)
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/full_app-builder.png)
 
 The App-Builder interface is split into three major vertical sections. On the left side of the screen, a navigation panel is provided, with the following links:  
 * “Home”: an outside link that redirects to the MiDRF App-Builder homepage  
@@ -93,7 +93,13 @@ This subsection includes the “Reset Colors” button, which resets the app’s
 
 The Image Upload tool can be used to upload images for several components of the app. Only images in .png and .jpg format can be uploaded. 
 * “Brand Logo”: The logo displayed at the top of the app. Should be high resolution. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/brand_logo.png)
+
 * “University Logo”: The logo displayed on the bottom of the application. Should be high resolution. 
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/university_logo.png)
+
 * “Application Icon”: The mobile home screen icon. After one is uploaded, an onscreen cropping tool will pop up, as the image should be square to work optimally. 
 * “Background Image”: If uploaded, this image is displayed instead of the primary application color for the app background. 
 
