@@ -6,7 +6,7 @@ The app provides a simple interface for registered research participants to reco
 
 ## Signing in and Managing Profiles
 
-IMAGE OF PROFILE DASHBOARD HERE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/profile_dashboard.png)
 
 Users of the MiDRF App (from here on referred to as Participants) may create and manage multiple profiles on the same mobile device. When a Participant first downloads the app, they will be presented with a blank profile dashboard. In order to start recording Diaries, they will need to create a profile.  
 
@@ -21,7 +21,7 @@ The creation of a new Participant profile will NOT create a new Subject ID (SID)
 
 ## Main Pages
 
-IMAGE OF MAIN PAGES HERE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/dashboard.png)
 
 After creating or signing in to a selected profile, Participants have access to four main pages by default: 
 * The Recording page, which allows Participants to record and upload audio with an associated image file (if image uploading is enabled). 
@@ -46,7 +46,7 @@ However, as with the backend, successful deployment of a MiDRF app will most lik
 
 ## Navigating the App-Builder
 
-IMAGE OF NAVIGATION PANEL HERE
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/navigation.png)
 
 The App-Builder interface is split into three major vertical sections. On the left side of the screen, a navigation panel is provided, with the following links:  
 * “Home”: an outside link that redirects to the MiDRF App-Builder homepage  
@@ -126,7 +126,6 @@ The Identifiers tool includes three labeled text entry forms. The first two shou
 * “Android Application ID”: The application ID used to identify and distribute the specific MiDRF App instance on Android devices and the Google play store. 
 * “Apple Application ID”: The application ID used to identify and distribute the specific MiDRF App instance on Apple devices and the Apple store. 
 * “Application Name”: The application name displayed after deployment. 
-
 
 ## Generating Your App Code 
 Once you have finished the steps above, click the Build App button at the bottom of the lefthand menu. This will generate a downloadable .zip file with the code for your MiDRF App according to the settings you specified in the previous steps.  
