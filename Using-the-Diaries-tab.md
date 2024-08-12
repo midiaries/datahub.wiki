@@ -82,9 +82,8 @@ If your GCP credentials are valid or a transcript is uploaded with the diary man
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/diary_transcript_viewer.png)
 
-There are two “Actions” buttons at the very top of the transcript interface: 
-* The green “MARK AS CORRECTED” button on the left adds a green “Corrected” label to the top of the transcript and marks the transcript as corrected in the [Transcriptions tab](https://github.com/midiaries/datahub/wiki/Using-the-Transcriptions-tab).   
-* The red “DELETE THIS TRANSCRIPT” button on the right irreversibly deletes the transcript. 
+> [!NOTE]
+> The red “DELETE THIS TRANSCRIPT” button at the very top of the transcript interface will irreversibly delete the transcript. 
 
 ## Transcription block layout 
 Each “section” of a transcript is called a transcription block. Each block has (in order):  
