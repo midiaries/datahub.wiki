@@ -1,6 +1,6 @@
 # Browser-based Admin Portal 
 
-The admin portal consists of two components – a web frontend and an API backend. 
+The [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) consists of two components – a web frontend and an API backend. 
 
 The files for these components can be cloned from the following [midiaries GitHub](https://github.com/midiaries) repositories: 
 
