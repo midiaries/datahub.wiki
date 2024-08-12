@@ -1,11 +1,11 @@
-You can navigate to the Subjects tab from the admin portal by clicking on the section titled “Subjects” in the left-hand sidebar, as indicated in the photo below by the arrow. 
+You can navigate to the Subjects tab from the [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) by clicking on the section titled “Subjects” in the left-hand sidebar, as indicated in the photo below by the arrow. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_1.png)
 
 
 # Adding Subjects manually 
 
-To begin adding a Subject in the Subjects tab, click on the “Add Subject” button found at the bottom of the page. 
+To begin adding a [Subject](https://github.com/midiaries/datahub/wiki/Glossary#subject) in the Subjects tab, click on the “Add Subject” button found at the bottom of the page. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_2.png) 
 
@@ -24,7 +24,7 @@ The first page displayed in the “Add a Subject” menu is the “Info” page,
 The “Hide Subject?” toggle button in the top right controls whether the Subject is hidden on the main Subjects page. If this button is toggled to be on, then the Subject will only appear on the main Subjects page and in Subject searches if the search bar is toggled to show hidden subjects. 
 
 > [!NOTE] 
-> Hiding a Subject only affects the results of the Subjects tab. The audio files associated with the Subject will still appear elsewhere. [Audio files can be hidden using the Diaries tab](HYPERLINK HERE).  
+> Hiding a Subject only affects the results of the Subjects tab. The audio files associated with the Subject will still appear elsewhere. [Audio files can be hidden using the Diaries tab](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab).  
 
 The “Subject ID” text field is used to assign a unique identifier to the Subject’s profile. The text field will allow any combination of numbers, letters, and symbols, but it will not allow you to assign a Subject a SID that is already associated with another profile. If the SID is already associated with another profile, a warning will appear below the text field and you will not be able to save the profile. 
 
@@ -37,20 +37,20 @@ The “Confirmation Status?” field is a dropdown menu that allows you to selec
 
 The “First Name”, “Last Name”, and “Email” text fields allow basic information about the Subject to be entered. 
 
-The “Participant Category” dropdown menu allows Subjects to be assigned to one or more of the [Participant Categories page](HYPERLINK HERE) of the [Manage tab](HYPERLINK HERE). MiDRF comes with [5 default Participant Categories](HYPERLINK HERE). 
+The “Participant Category” dropdown menu allows Subjects to be assigned to one or more of the [Participant Categories page](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-participant-categories) of the [Manage tabs](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs). MiDRF comes with 5 default Participant Categories: Adult, Teen, Kid, Team, and Test. 
 
 The “Consented?” toggle can be used to track whether consent has been obtained from the Subject to use their data for research purposes. 
 
 The “Opted Out of Payment?” toggle can be used to track whether the Subject indicated they do not wish to be compensated for their participation.  
 
-The “Payment To” dropdown menu allows the selection of where the Subject’s participation payment should be sent. By default, the only option is “Me (Self)” which indicates that payment should be sent to the Subject. Additional payment options can be created in the [Payment Groups page](HYPERLINK HERE) of the [Manage tab](HYPERLINK HERE). 
+The “Payment To” dropdown menu allows the selection of where the Subject’s participation payment should be sent. By default, the only option is “Me (Self)” which indicates that payment should be sent to the Subject. Additional payment options can be created in the [Payment Groups page](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods) of the [Manage tabs](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs). 
 
 Once you are finished adding the information that you would like to, you can press the “Save” button in the bottom right to save your changes and close the “Add a Subject” window or you can navigate to one of the other pages of the “Add a Subject” window to continue adding information. 
  
 
 ## Adding Subjects: Bio/Demo 
 
-If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then the Bio/Demo pane of the “Add a Subject” window is the location that stores the information provided by the participant during sign-up. 
+If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then the Bio/Demo pane of the “Add a Subject” window is the location that stores the information provided by the participant during sign-up. 
 
 The information in the Bio/Demo pane can also be edited or added manually. 
 
@@ -67,7 +67,7 @@ The “How did you hear about us?” and “Anything else you’d like to tell u
 
 ## Adding Subjects: Coding 
 
-The Coding pane of the “Add a Subject” window stores information about the Subject that is manually coded by the researcher and is used for [report generation](LINK HERE) and [MFA TextGrid downloads](LINK HERE). 
+The Coding pane of the “Add a Subject” window stores information about the Subject that is manually coded by the researcher and is used for [report generation](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab) and [MFA TextGrid downloads](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#transcripts). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/subjects_tab_images/UTST_5.png) 
 
@@ -146,7 +146,7 @@ The “Subject Details” page displays the information that is stored in that S
 
 # Updating Subject profiles that are generated by mobile or browser sign-ups 
 
-If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](LINK HERE) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then a Subject profile will be created for the participant in your Admin Portal after they complete the sign-up form.  
+If you are using the MiDRF Admin Portal along with the [MiDRF App-Builder](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder) or the [browser-based MiDRF sign-up form](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#configuring-the-online-sign-up-form), then a Subject profile will be created for the participant in your Admin Portal after they complete the sign-up form.  
 
 Information from the sign-up form will be used to fill in parts of the Info pane and Bio/Demo pane of the Subject profile; however, some fields will need to be manually updated. 
 
