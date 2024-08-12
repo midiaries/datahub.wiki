@@ -2,7 +2,7 @@ Unlike the other tabs described elsewhere in the MiDRF documentation, the “Man
 
 # Managing Participant Categories 
 
-The Participant Categories tab is used to create and manage Participant Categories: the major categories used to sort Subjects for analysis or study.  
+The Participant Categories tab is used to create and manage [Participant Categories](https://github.com/midiaries/datahub/wiki/Glossary#participant-category): the major categories used to sort [Subjects](https://github.com/midiaries/datahub/wiki/Glossary#subject) for analysis or study.  
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/participant_category_tab/participant_category_viewer.png)
 
@@ -33,7 +33,7 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 # Managing Payment Groups 
 
-The Payment Group tab is used to create and manage Payment Groups: groups to which Subjects can be assigned to indicate who should receive payment for their completion of their diary recording goals. 
+The Payment Group tab is used to create and manage [Payment Groups](https://github.com/midiaries/datahub/wiki/Glossary#payment-group): groups to which Subjects can be assigned to indicate who should receive payment for their completion of their [Diary](https://github.com/midiaries/datahub/wiki/Glossary#diary) recording goals. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/payment_group_tab/payment_groups_viewer.png)
 
@@ -63,7 +63,7 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 # Managing Pay Periods 
 
-The Pay Periods tab can be used to create and manage Pay Periods: date ranges affiliated with a particular audio recording goal that can be used to evaluate if Subjects are recording sufficient audio over a given time span to receive payment. Specifically, these ranges are used by the [Summary: Diarist Activity](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#summary-diarist-activity) page accessible through the [Reports](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab) tab. 
+The Pay Periods tab can be used to create and manage [Pay Periods](https://github.com/midiaries/datahub/wiki/Glossary#pay-period): date ranges affiliated with a particular audio recording goal that can be used to evaluate if Subjects are recording sufficient audio over a given time span to receive payment. Specifically, these ranges are used by the [Summary: Diarist Activity](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab#summary-diarist-activity) page accessible through the [Reports](https://github.com/midiaries/datahub/wiki/Using-the-Report-Tab) tab. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/pay_periods_tab/pay_period_viewer.png)
 
@@ -91,7 +91,7 @@ Click the “SAVE” button at the bottom to save any changes or confirm the add
 
 # Managing Users 
 
-The Users tab can be used to create and manage MiDRF Admin Portal Users: members of your research team or project with varying permissions to access and edit the data you are collecting, as well as control the various application settings described in this documentation. 
+The Users tab can be used to create and manage MiDRF Admin Portal [Users](https://github.com/midiaries/datahub/wiki/Glossary#users): members of your research team or project with varying permissions to access and edit the data you are collecting, as well as control the various application settings described in this documentation. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/users_tab/user_viewer.png)
 
