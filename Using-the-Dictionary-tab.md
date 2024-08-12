@@ -1,4 +1,4 @@
-You can navigate to the Dictionary tab from the Admin Portal by clicking on the section titled “Dictionary” in the left-hand sidebar, as indicated in the photo below by the arrow. 
+You can navigate to the Dictionary tab from the [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) by clicking on the section titled “Dictionary” in the left-hand sidebar, as indicated in the photo below by the arrow. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/dictionary_tab_images/UTDT_1.png)
 
@@ -16,7 +16,7 @@ Click on the “Add Word” button at the bottom of the Dictionary page to add y
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/dictionary_tab_images/UTDT_2.png) 
 
-This will open the “Add a Word” window which has two text fields and a toggle button. The “Word” text field is for the orthographic spelling of the word that is used in [transcripts](HYPERLINK HERE). The “Phonemes” text field is for the pronunciation of the word using the [ARPAbet phoneme set](http://www.speech.cs.cmu.edu/cgi-bin/cmudict#phones). The toggle button allows you to set a word’s status to “Enabled” and be recognized as a valid word by the [Transcription Checker](HYPERLINK HERE) or “Disabled” and not be recognized as a valid word by the [Transcription Checker](HYPERLINK HERE). 
+This will open the “Add a Word” window which has two text fields and a toggle button. The “Word” text field is for the orthographic spelling of the word that is used in [transcripts](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts). The “Phonemes” text field is for the pronunciation of the word using the [ARPAbet phoneme set](http://www.speech.cs.cmu.edu/cgi-bin/cmudict#phones). The toggle button allows you to set a word’s status to “Enabled” and be recognized as a valid word by the [Transcription Checker](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#validating-corrected-transcripts) or “Disabled” and not be recognized as a valid word by the [Transcription Checker](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#validating-corrected-transcripts). 
 
 > [!NOTE] 
 > MiDRF requires the text in the "Phonemes” field to use the ARPAbet phoneme set with lexical stress indicated for all vowels. 
