@@ -1,6 +1,6 @@
-This tutorial will cover the steps necessary to go from initially logging into the MiDRF Admin Portal to downloading transcripts and reports for your data. 
+This tutorial will cover the steps necessary to go from initially logging into the MiDRF [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) to downloading transcripts and reports for your data. 
 
-This tutorial assumes that you already have at least one participant with at least one recording that you will be manually uploading. If you are interested in collecting data remotely with your own version of the MiDRF mobile app, you can learn more about how to set that up on the help page for [the MiDRF App-Builder](LINK HERE). 
+This tutorial assumes that you already have at least one participant with at least one recording that you will be manually uploading. If you are interested in collecting data remotely with your own version of the MiDRF mobile app, you can learn more about how to set that up on the help page for [the MiDRF App-Builder](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder). 
 
 Once you have deployed the [frontend](https://github.com/midiaries/admin-backend) and [backend](https://github.com/midiaries/admin-backend) servers and navigated to the login page of the Admin Portal, you will need to provide a username and password to access your version of MiDRF. The default login credentials are: 
 
@@ -9,10 +9,10 @@ Once you have deployed the [frontend](https://github.com/midiaries/admin-backend
 * Password: `ChangeMePlease!` 
 
 > [!TIP]
-> You can learn more about adding users and resetting passwords for user accounts [here](LINK HERE).  
+> You can learn more about adding users and resetting passwords for user accounts [here](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-users).  
 
 
-# Adding a Subject
+# Adding a [Subject](https://github.com/midiaries/datahub/wiki/Glossary#subject)
 
 After logging in, click on the Subjects tab in the lefthand sidebar to bring up the Subjects page. 
 
@@ -88,12 +88,12 @@ Navigate to the “Transcripts” pane and click on the arrow on the righthand s
 Check the transcript for errors and make any changes or redactions that are necessary.  
 
 > [!TIP]
-> You can learn more about correcting diary transcripts in the [Correcting Diary Transcripts section](LINK HERE). 
+> You can learn more about correcting diary transcripts in the [Correcting Diary Transcripts section](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab#correcting-diary-transcripts). 
 
-Click the “Check” button in the top right corner of the Transcripts pane to run the Transcription Checker. If errors are found, fix them and click the “Check” button again (repeat until no errors are found). 
+Click the “Check” button in the top right corner of the Transcripts pane to validate the transcript with the Transcription Checker. If errors are found, fix them and click the “Check” button again (repeat until no errors are found). 
 
 > [!TIP]
-> You can learn more about the Transcription Checker and using the Diary Details page on the [Using the Diaries tab page](LINK HERE). 
+> You can learn more about validating transcripts and using the Diary Details page on the [Using the Diaries tab page](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-tab). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_14.png)
 
@@ -124,4 +124,4 @@ The Reports page provides another location to download Diary transcripts. There 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/tutorial_images/Tutorial_17.png)
 
 > [!TIP]
-> You can learn more about using the Reports page on the [Using the Reports tab page](LINK HERE). 
+> You can learn more about using the Reports page on the [Using the Report tab page](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab). 
