@@ -30,6 +30,9 @@
 
 * Date ranges affiliated with a Diary recording goal (in minutes) that can be used to evaluate if Subjects are recording enough audio over a given time span to receive payment. 
 
+### Subject
+* A Subject is the collection of data and information in the database that is associated with a particular participant.
+
 ### Subject ID / SID 
 
 * The Subject ID is a unique identifier which ties subjects to their diaries. SIDs are not created by default when a Subject registers with the mobile app, but instead must be created by a user of the Admin Portal. 
