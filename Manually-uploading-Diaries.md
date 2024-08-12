@@ -1,11 +1,11 @@
-To manually upload a Diary through the Admin Portal, navigate to the “Quick Add: Diary” tab in the left-hand sidebar as shown with the arrow in the screenshot below. 
+To manually upload a [Diary](https://github.com/midiaries/datahub/wiki/Glossary#diary) through the [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal), navigate to the “Quick Add: Diary” tab in the left-hand sidebar as shown with the arrow in the screenshot below. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_1.png)
 
 
 # Selecting a Subject
 
-The first step to manually upload an audio file on the “Quick Add: Diary” page, as shown below, is to either select a Subject that has a Manual Profile or to add a Manual Profile to an existing Subject. 
+The first step to manually upload an audio file on the “Quick Add: Diary” page, as shown below, is to either select a [Subject](https://github.com/midiaries/datahub/wiki/Glossary#subject) that has a Manual Profile or to add a Manual Profile to an existing Subject. 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_2.png) 
 
@@ -58,7 +58,7 @@ Clicking on the “Select file(s)” field will allow you to select the audio an
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/manually_uploading_audio_images/MUA_9.png) 
 
-The “Transcribe?” toggle lets you control whether or not the audio file is passed through ASR to generate a transcript. If this toggle is set to off, the audio file will not be automatically transcribed by your ASR service. 
+The “Transcribe?” toggle lets you control whether or not the audio file is passed through an Automatic Speech Recognition service to generate a transcript. If this toggle is set to off, the audio file will not be automatically transcribed by your ASR service. 
 
 After you have selected the Subject, date, and files, clicking the “UPLOAD” button will cause the files to be uploaded to the server. Once the files are finished uploading, the “Existing Diaries” submenu pane will update itself with the newly added Diaries. 
 
