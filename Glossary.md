@@ -2,17 +2,21 @@
 
 * The Admin Portal is the primary graphical user interface that users will interact with in using the MI Diaries Research Framework.  
 
-### Frontend & backend 
+### Diary  
 
-* The terms “frontend” and “backend” are only used to refer to specific folders and files that are required for running the Admin Portal interface. 
+* A Diary is the whole data object for a dated entry in the MI Diaries Research Framework; this includes the audio files, the transcripts, the metadata, and any other associated files (such as images). 
 
-### Subject ID / SID 
+### Diary Number / Diary <span>#</span> 
 
-* The Subject ID is a unique identifier which ties subjects to their diaries. SIDs are not created by default when a Subject registers with the mobile app, but instead must be created by a user of the Admin Portal. 
+* The Diary Number of a Diary is set based on the date the Diary was recorded and the number of recordings for that Subject on that date.
 
 ### Editing Status 
 
 * Attribute of a Diary which indicates if a primary transcript has been selected and corrected or if that process is still ongoing. 
+
+### Frontend & backend 
+
+* The terms “frontend” and “backend” are only used to refer to specific folders and files that are required for running the Admin Portal interface. 
 
 ### Participant Category 
 
@@ -26,13 +30,9 @@
 
 * Date ranges affiliated with a Diary recording goal (in minutes) that can be used to evaluate if Subjects are recording enough audio over a given time span to receive payment. 
 
-### Diary  
+### Subject ID / SID 
 
-* A Diary is the whole data object for a dated entry in the MI Diaries Research Framework; this includes the audio files, the transcripts, the metadata, and any other associated files (such as images). 
-
-### Diary Number / Diary <span>#</span> 
-
-* The Diary Number of a Diary is set based on the date the Diary was recorded and the number of recordings for that Subject on that date.
+* The Subject ID is a unique identifier which ties subjects to their diaries. SIDs are not created by default when a Subject registers with the mobile app, but instead must be created by a user of the Admin Portal. 
 
 ### Users
 
