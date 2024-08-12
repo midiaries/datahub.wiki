@@ -3,7 +3,7 @@ The reports tab is divided into two sections, Viewable and Downloads. The Viewab
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/report_tab.png)
 
 # Summary: Diarist Activity
-The Summary: Diarist Activity page provides an interface for assessing if Subjects meet the recording time goal to be paid for a given Pay Period. Pay Periods can be created, edited, and deleted via the [Pay Periods Tab](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods). 
+The Summary: Diarist Activity page provides an interface for assessing if [Subjects](https://github.com/midiaries/datahub/wiki/Glossary#subject) meet the recording time goal to be paid for a given [Pay Period](https://github.com/midiaries/datahub/wiki/Glossary#pay-period). Pay Periods can be created, edited, and deleted via the [Pay Periods Tab](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-pay-periods). 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/report_tab/report_diary_durations.png)
 
@@ -11,7 +11,7 @@ Select the Pay Period you would like a report for from the dropdown menu underne
 
 By default, this dropdown menu does not display Pay Periods marked as inactive through the Pay Periods tab. Click the underlined “Switch to all periods” toggle text below the dropdown menu to display both active and inactive Pay Periods. 
 
-When a report is generated, the results are displayed in a display table with seven columns: Subject ID (SID), Participant Category, the number of diaries the Subject uploaded in the given period, the total number of minutes of audio they’ve recorded, if they qualify for payment given the pay period’s goal duration, if they’ve opted in to payment, and who the payment should be directed to. 
+When a report is generated, the results are displayed in a display table with seven columns: [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid), [Participant Category](https://github.com/midiaries/datahub/wiki/Glossary#participant-category), the number of [Diaries](https://github.com/midiaries/datahub/wiki/Glossary#diary) the Subject uploaded in the given period, the total number of minutes of audio they’ve recorded, if they qualify for payment given the pay period’s goal duration, if they’ve opted in to payment, and who the payment should be directed to. 
 
 The search bar at the top of the display searches the results by SID. 
 
@@ -35,7 +35,7 @@ Content Search can also be set to search by regular expressions (RegEx). This ca
 > [!NOTE] 
 > Make sure to start your query with “.*” if you would like to locate a pattern in the middle of a transcription block, as the period asterisk combination will serve as a wildcard for any preceding context. Otherwise, the search will begin at the front of each transcription block and only match if the block begins with your query. For instance, if you want to search for the word button, the query “.*button” will return all instances of a diarist saying button. The query “button” will only return instances where a diarist begins a transcription block with the word button.  
 
-To only include Transcripts whose Editing Statuses’ have been set to “Completed” (through [Diary Details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#diary-details)) in your search results, check the checkbox labeled “Comp” to the right of the RegEx checkbox. 
+To only include Transcripts whose [Editing Statuses’](https://github.com/midiaries/datahub/wiki/Glossary#editing-status) have been set to “Completed” (through [Diary Details](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#diary-details)) in your search results, check the checkbox labeled “Comp” to the right of the RegEx checkbox. 
 
 All transcription blocks which match the search query are returned to the Content Search display table, with columns corresponding to the resulting transcription block’s SID, Participant Category, start timestamp, end timestamp, and content. The results can be sorted by any of these columns by clicking any column’s header. On the far right of the table, each transcription block result has a “VIEW” button which will open a new tab with the [Diary Viewer](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) page for the diary the transcription block is in. If a diary has multiple transcripts, results from all of that diary’s transcripts will be returned for the search, not just from the most recent or corrected transcript.
 
