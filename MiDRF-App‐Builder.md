@@ -1,4 +1,4 @@
-While the MI Diaries Research Framework (MiDRF) [Backend and Admin Portal](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework#browser-based-admin-portal) enable a research team to collaboratively upload and manage Subjects and Diaries, the MiDRF App is the outward facing component, a mobile application through which research participants can directly contribute audio recordings. 
+While the MI Diaries Research Framework (MiDRF) [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) enables a research team to collaboratively upload and manage [Subjects](https://github.com/midiaries/datahub/wiki/Glossary#subject) and [Diaries](https://github.com/midiaries/datahub/wiki/Glossary#diary), the MiDRF App is the outward facing component, a mobile application through which research participants can directly contribute audio recordings. 
 
 The app provides a simple interface for registered research participants to record audio, remotely upload audio and photo files to a specified MiDRF backend database, review their previous recordings, and view their progress towards achieving recording goals. These functions are further described below. 
 
@@ -17,7 +17,7 @@ To create a profile, they will need to enter their first name, last name, and em
 
 ### Profile versus Subject ID
 
-The creation of a new Participant profile will NOT create a new Subject ID (SID) in the MiDRF Admin Portal. Instead, it will create a new entry in the [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab) tab of the portal without an SID. You can then confirm and assign an SID to their profile via the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info) interface.
+The creation of a new Participant profile will NOT create a new [Subject ID (SID)](https://github.com/midiaries/datahub/wiki/Glossary#subject-id--sid) in the MiDRF Admin Portal. Instead, it will create a new entry in the [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab) tab of the portal without an SID. You can then confirm and assign an SID to their profile via the [Edit Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab#adding-subjects-info) interface.
 
 ## Main pages
 
