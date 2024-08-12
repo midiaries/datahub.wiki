@@ -2,11 +2,11 @@
 
 The MI Diaries Research Framework (or MiDRF for short) consists of two primary components: 
 
-* A ready-to-use browser-based research tool for storing, viewing, and managing audio and image files, as well as generating, editing, and automatically checking transcripts of the audio recordings.  
+* The MiDRF Admin Portal: a ready-to-use browser-based research tool for storing, viewing, and managing audio and image files, as well as generating, editing, and automatically checking transcripts of the audio recordings.  
 
-* A configurable mobile app for use on any Android or Apple smartphone to collect data that can be uploaded directly and securely to the MI Diaries Research Framework browser-based research tool. 
+* The MiDRF App-Builder: a website that makes it easy to build a configurable mobile app for use on any Android or Apple smartphone to collect data that can be uploaded directly and securely to the MiDRF Admin Portal. 
 
-MiDRF also provides tools for managing subject demographic information, maintaining a custom pronunciation dictionary, generating reports about subjects and collected data, tracking payment of research subjects, and more! 
+MiDRF also provides tools for [managing subject demographic information](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), [maintaining a custom pronunciation dictionary](https://github.com/midiaries/datahub/wiki/Using-the-Dictionary-tab), [generating reports about subjects and collected data](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab), [tracking payment of research participants](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-payment-groups), and more! 
  
 
 ## What type of projects can MiDRF be used for?  
