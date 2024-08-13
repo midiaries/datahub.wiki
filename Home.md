@@ -90,11 +90,13 @@ If you encounter a bug or some other issue that isn’t addressed in the Wiki pa
 
 You can also use the Issues page to submit requests for features or modifications that you feel would make MiDRF a better tool for researchers, and we will consider implementing it in a future version of MiDRF. However, we cannot promise that we will be able to incorporate every request into future updates. 
 
+You can additionally contact us at [mi.diaries@msu.edu](mailto:mi.diaries@msu.edu) to report issues or ask questions. Please include the phrase “MiDRF Support” along with a short description of your issue or question in the subject line of your email to ensure that it is seen and responded to in a timely fashion.
 
 ## Contributors 
 
 We would like to thank the following individuals for their contributions to making this project possible: 
- 
+
+* [Jack Rechsteiner](https://jackrechsteiner.github.io/) and Connor Bechler for helping to develop the initial release of MiDRF and writing the accompanying documentation.
 
 ## Citation information 
 
