@@ -1,3 +1,5 @@
+The documentation for MiDRF uses a few terms in specific ways that may differ from conventional usage. This page provides short definitions of these terms for clarification.
+
 ### Admin Portal 
 
 * The Admin Portal is the primary graphical user interface that users will interact with in using the MI Diaries Research Framework.  
