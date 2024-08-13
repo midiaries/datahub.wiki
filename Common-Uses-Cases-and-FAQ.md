@@ -19,5 +19,5 @@ MiDRF may be used for a wide range of research projects, and here we describe tw
     8. Download resulting transcriptions and audio for analysis
 
 # Frequently Asked Questions
-1. (Insert FAQs here)
+1. (Will be added as questions are received)
 
