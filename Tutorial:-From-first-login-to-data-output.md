@@ -65,7 +65,7 @@ For the purposes of this tutorial, leave the “Transcribe?” toggle toggled on
 Click the “Upload” button and wait for the file to upload to the database. 
 
 > [!TIP]
-> You can learn more about manually uploading diaries on the [Manually uploading Diaries page](https://github.com/midiaries/datahub/wiki/Manually-uploading-Diaries). 
+> You can learn more about manually uploading diaries on the [Uploading Diaries manually page](https://github.com/midiaries/datahub/wiki/Uploading-Diaries-manually). 
 
 
 # Viewing and correcting your uploaded Diary
