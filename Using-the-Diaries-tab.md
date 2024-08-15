@@ -39,6 +39,10 @@ If there is no SID assigned to the profile or you’d like to change which profi
 
 There are also two toggle switches on the right side of the Diary Details section: “Hidden?”, which toggles if the diary is hidden in the [Recent Diaries] viewer, and “Feature Diary?”, which controls if the diary is shown as featured in the “Feat” column of the [Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#navigating-recent-diaries) viewer. 
 
+Under the two toggle switches, there is a red "DELETE DIARY" button. Clicking this button will open a popup window that displays the number of files, transcripts, and sentences that will be deleted with the diary entry. Click the "WHOOPS" button at the bottom to cancel deletion, or the "YES" button to confirm it.
+
+![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/diaries_tab_images/delete_diary_window.png)
+
 At the bottom, there is an “Editing Status?” drop-down menu, which allows you to set the current editing status of the diary’s transcript to “Not Started,” “In Progress,” or “Completed.” This status is displayed in the first column of the [Recent Diaries](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#using-the-diary-display-columns) display table. 
 ## Audio 
 The Audio section displays an audio player for listening to the diary’s audio, as well as a “Download audio as...” drop-down menu with a “DOWNLOAD” button next to it. 
