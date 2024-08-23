@@ -4,7 +4,7 @@ The MI Diaries Research Framework (or MiDRF for short) consists of two primary c
 
 * The MiDRF Admin Portal: a ready-to-use browser-based research tool for storing, viewing, and managing audio and image files, as well as generating, editing, and automatically checking transcripts of the audio recordings.  
 
-* The MiDRF App-Builder: a website that makes it easy to build a configurable mobile app for use on any Android or Apple smartphone to collect data that can be uploaded directly and securely to the MiDRF Admin Portal. 
+* The MiDRF App Builder: a website that makes it easy to build a configurable mobile app for use on any Android or Apple smartphone to collect data that can be uploaded directly and securely to the MiDRF Admin Portal. 
 
 MiDRF also provides tools for [managing subject demographic information](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-tab), [maintaining a custom pronunciation dictionary](https://github.com/midiaries/datahub/wiki/Using-the-Dictionary-tab), [generating reports about subjects and collected data](https://github.com/midiaries/datahub/wiki/Using-the-Report-tab), [tracking payment of research participants](https://github.com/midiaries/datahub/wiki/Using-the-Manage-tabs#managing-payment-groups), and more! 
  
@@ -105,10 +105,10 @@ MiDRF was designed and implemented by [Betsy Sneller](https://betsysneller.githu
 Please cite us if you use MiDRF in research publications.
 
 ### Suggested in-text citation for MiDRF components:
-* MiDRF app (Sneller et al., 2023) 
-* MiDRF research framework (Sneller et al., 2024)
-* MiDRF app (Sneller et al., 2023) and research framework (Sneller et al., 2024)
+* MiDRF App Builder (Sneller et al., 2023) 
+* MiDRF Admin Portal (Sneller et al., 2024)
+* MiDRF App Builder (Sneller et al., 2023) and Admin Portal (Sneller et al., 2024)
 
 ### Bibliographic entries:
 * Sneller, Betsy, Russ Werner, Hemkesh Agrawal, Daniel Magaway, Tess Coleman, Shiyu Yan, Albert Crooks. 2023. MiDRF App Builder. [doi]
-* Sneller, Betsy, Russ Werner, Jack Rechsteiner, and Connor Bechler. 2024. MiDRF Research Framework. [doi]
+* Sneller, Betsy, Russ Werner, Jack Rechsteiner, and Connor Bechler. 2024. MiDRF Admin Portal. [doi]
