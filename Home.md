@@ -100,7 +100,7 @@ We would like to thank the following individuals for their contributions to maki
 
 ## Citing MiDRF and its components
 
-MiDRF was designed and implemented by [Betsy Sneller](https://betsysneller.github.io/) and Russ Werner, with support from the National Science Foundation grant [#BCS-2119975](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2119975&HistoricalAwards=false) and the National Endowment for the Humanities Digital Humanities Advancement grant [#HAA-284835-22](https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-284835-22), with support from the named people below. 
+MiDRF was designed and implemented by [Betsy Sneller](https://betsysneller.github.io/) and Russ Werner, with support from the National Science Foundation grant [#BCS-2119975](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2119975&HistoricalAwards=false) and the National Endowment for the Humanities Digital Humanities Advancement grant [#HAA-284835-22](https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-284835-22), with support from the named contributors in the bibliographic entries.
 
 Please cite us if you use MiDRF in research publications.
 
