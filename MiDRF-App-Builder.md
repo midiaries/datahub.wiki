@@ -29,7 +29,7 @@ After creating or signing in to a selected profile, Participants have access to 
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/four_pages.png)
 
-*These pages may be disabled through the [Features](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features) section of the App-Builder.
+*These pages may be disabled through the [Features](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder#enablingdisabling-default-features) section of the App Builder.
 
 ### Uploading Diaries
 
@@ -38,26 +38,26 @@ Once their profile is created, the Participant may begin recording via the Recor
 > [!NOTE]
 > When a Participant first begins uploading diaries, you must use the [Add SID](https://github.com/midiaries/datahub/wiki/Using-the-Diaries-Tab#adding-sids-to-new-diaries) interface of the Admin Portal to link their diaries with an SID. This process does not occur automatically, even if an SID has already been assigned to the Participant’s profile via the [Subjects](https://github.com/midiaries/datahub/wiki/Using-the-Subjects-Tab) interface of the Admin Portal. 
 
-# Using the MiDRF App-Builder
+# Using the MiDRF App Builder
 
-The MiDRF App-Builder provides an interface for researchers to customize and build a copy of the MiDRF App for deployment on iOS and Android devices with minimal programming. 
+The MiDRF App Builder provides an interface for researchers to customize and build a copy of the MiDRF App for deployment on iOS and Android devices with minimal programming. 
 
 However, as with the backend, successful deployment of a MiDRF app will most likely require the assistance of an IT professional familiar with deploying mobile apps, a signup form, and a fully set-up MiDRF backend server (see [Setting up MiDRF](https://github.com/midiaries/datahub/wiki/Setting-up-the-MI-Diaries-Research-Framework) for more details on this process).  
 
-## Navigating the App-Builder
+## Navigating the App Builder
 
 ![](https://github.com/midiaries/datahub/blob/master/midrf_wiki_assets/app-builder-images/full_app-builder.png)
 
-The App-Builder interface is split into three major vertical sections. On the left side of the screen, a navigation panel is provided, with the following links:  
-* “Home”: an outside link that redirects to the MiDRF App-Builder homepage  
+The App Builder interface is split into three major vertical sections. On the left side of the screen, a navigation panel is provided, with the following links:  
+* “Home”: an outside link that redirects to the MiDRF App Builder homepage  
 * “About”: an internal link that opens a popup with the project credits 
 * “MI Diaries”: an outside link that opens the MI Diaries project homepage 
-* “Color Selector” -> “Identifiers”: internal links to the various App-Builder tools described below 
-* “Save”: an internal link that downloads the current App-Builder project for future reloading 
-* “Continue”: an internal link for uploading previously saved App-Builder projects 
+* “Color Selector” -> “Identifiers”: internal links to the various App Builder tools described below 
+* “Save”: an internal link that downloads the current App Builder project for future reloading 
+* “Continue”: an internal link for uploading previously saved App Builder projects 
 * “Build App”: checks if all required fields are filled, and if so, builds and downloads a deployment-ready MiDRF App 
 
-The center vertical section of the App-Builder interface is composed of the App-Builder tools described below, and you can navigate between them using the scroll bar on the right or the navigation bar described above. 
+The center vertical section of the App Builder interface is composed of the App Builder tools described below, and you can navigate between them using the scroll bar on the right or the navigation bar described above. 
 
 The rightmost panel of the screen displays an interactive demo of the customized MiDRF App, displaying any visual changes you’ve made using the tools below. You can interact with the demo by clicking on the screen, which provides demo versions of each of the [four major app pages described above](https://github.com/midiaries/datahub/wiki/MiDRF-App-Builder#Main-Pages). Otherwise, you can click on the arrows below the screen to move through the pages sequentially, moving from Profile Selection -> Dashboard -> Recording -> Progress Bar -> Statistics -> History, and then repeating. 
 
