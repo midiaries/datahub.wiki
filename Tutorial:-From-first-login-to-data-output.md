@@ -1,6 +1,6 @@
 This tutorial will cover the steps necessary to go from initially logging into the MiDRF [Admin Portal](https://github.com/midiaries/datahub/wiki/Glossary#admin-portal) to downloading transcripts and reports for your data. 
 
-This tutorial assumes that you already have at least one participant with at least one recording that you will be manually uploading. If you are interested in collecting data remotely with your own version of the MiDRF mobile app, you can learn more about how to set that up on the help page for [the MiDRF App-Builder](https://github.com/midiaries/datahub/wiki/MiDRF-App%E2%80%90Builder). 
+This tutorial assumes that you already have at least one participant with at least one recording that you will be manually uploading. If you are interested in collecting data remotely with your own version of the MiDRF mobile app, you can learn more about how to set that up on the help page for [the MiDRF App Builder](https://github.com/midiaries/datahub/wiki/MiDRF-App-Builder). 
 
 Once you have deployed the [frontend](https://github.com/midiaries/admin-backend) and [backend](https://github.com/midiaries/admin-backend) servers and navigated to the login page of the Admin Portal, you will need to provide a username and password to access your version of MiDRF. The default login credentials are: 
 
