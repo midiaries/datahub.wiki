@@ -98,6 +98,17 @@ We would like to thank the following individuals for their contributions to maki
 
 * [Jack Rechsteiner](https://jackrechsteiner.github.io/) and [Connor Bechler](https://connorbechler.github.io/) for helping to develop the initial release of MiDRF and writing the accompanying documentation.
 
-## Citation information 
+## Citing MiDRF and its components
 
-To cite the MI Diaries Research Framework, please use the following citation information: 
+MiDRF was designed and implemented by [Betsy Sneller](https://betsysneller.github.io/) and Russ Werner, with support from the National Science Foundation grant [#BCS-2119975](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2119975&HistoricalAwards=false) and the National Endowment for the Humanities Digital Humanities Advancement grant [#HAA-284835-22](https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-284835-22), with support from the named people below. 
+
+Please cite us if you use MiDRF in research publications.
+
+### Suggested in-text citation for MiDRF components:
+* MiDRF app (Sneller et al., 2023) 
+* MiDRF research framework (Sneller et al., 2024)
+* MiDRF app (Sneller et al., 2023) and research framework (Sneller et al., 2024)
+
+### Bibliographic entries:
+* Sneller, Betsy, Russ Werner, Hemkesh Agrawal, Daniel Magaway, Tess Coleman, Shiyu Yan, Albert Crooks. 2023. MiDRF App Builder. [doi]
+* Sneller, Betsy, Russ Werner, Jack Rechsteiner, and Connor Bechler. 2024. MiDRF Research Framework. [doi]
