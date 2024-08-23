@@ -96,7 +96,7 @@ You can additionally contact us at [mi.diaries@msu.edu](mailto:mi.diaries@msu.ed
 
 We would like to thank the following individuals for their contributions to making this project possible: 
 
-* [Jack Rechsteiner](https://jackrechsteiner.github.io/) and Connor Bechler for helping to develop the initial release of MiDRF and writing the accompanying documentation.
+* [Jack Rechsteiner](https://jackrechsteiner.github.io/) and [Connor Bechler](https://connorbechler.github.io/) for helping to develop the initial release of MiDRF and writing the accompanying documentation.
 
 ## Citation information 
 
