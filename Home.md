@@ -104,8 +104,10 @@ Please cite us if you use MiDRF in research publications.
 * MiDRF App Builder (Sneller et al., 2023) and Admin Portal (Sneller et al., 2024)
 
 ### Bibliographic entries:
-* Sneller, Betsy, Russ Werner, Hemkesh Agrawal, Daniel Magaway, Tess Coleman, Shiyu Yan, Albert Crooks. 2023. MiDRF App Builder. [doi]
-* Sneller, Betsy, Russ Werner, Jack Rechsteiner, and Connor Bechler. 2024. MiDRF Admin Portal. [doi]
+* Sneller, Betsy, Russ Werner, Hemkesh Agrawal, Daniel Magaway, Tess Coleman, Shiyu Yan, Albert Crooks. 2023. MiDRF App Builder. [![DOI](https://zenodo.org/badge/702727682.svg)](https://zenodo.org/doi/10.5281/zenodo.13617857)
+
+* Sneller, Betsy, Russ Werner, Jack Rechsteiner, and Connor Bechler. 2024. MiDRF Admin Portal. [![DOI](https://zenodo.org/badge/702727682.svg)](https://zenodo.org/doi/10.5281/zenodo.13617857)
+
 
 ## Contributors 
 
