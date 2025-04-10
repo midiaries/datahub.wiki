@@ -64,7 +64,7 @@ The minimum resources you will need to get started with MiDRF are:
 
 This will allow you to use MiDRF as a standalone system on a local computer, but you will be unable to utilize the web-dependent functionalities or collect data using the MiDRF Mobile App. 
 
-* To use all the capabilities of MiDRF, you will additionally need: 
+To use all the capabilities of MiDRF, you will additionally need: 
 
 * A Docker host for the frontend and backend folders OR a server that can run the Node backend files and somewhere that can deploy the frontend files  
 
